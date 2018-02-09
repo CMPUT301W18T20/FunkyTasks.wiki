@@ -1,10 +1,11 @@
 Feb 5 - 9th
 1. Figuring out internal schedule 
 2. Half of use cases 
+3. Start UI diagram
 
 Feb 11 - 17th **P2 due(Friday 16th)**
 1. All of the use cases 
-2. Diagram of user interface 
+2. Finish UI Diagram
 3. Peer review forms 
 
 Feb 18 - 23th ** Reading Week **
