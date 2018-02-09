@@ -17,6 +17,8 @@ Feb 18 - 23th ** Reading Week **
 
 Feb 25th - Mar 3rd **P3 due (Monday 26th)**
 1. User story 1 
+2. Create Login screen
+3. Create main page that shows task options
 
 Mar 4 - 10th 
 
