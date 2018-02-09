@@ -1,1 +1,1 @@
-Welcome to the FunkyTasks wiki!
+**Welcome to the FunkyTasks wiki!**
