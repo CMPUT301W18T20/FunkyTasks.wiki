@@ -18,6 +18,8 @@ Feb 18 - 23th ** Reading Week **
 Feb 25th - Mar 3rd **P3 due (Monday 26th)**
 1. Create Login screen
 2. Create main page that shows task options
+3. Create post activity in-line with home page
+4. Create list view request activity in-line with home page
 
 Mar 4 - 10th 
 
