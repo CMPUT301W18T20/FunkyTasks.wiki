@@ -16,7 +16,6 @@ Feb 18 - 23th
 
 Feb 25th - Mar 3rd **P3 due (26)**
 1. User story 1 
-2. 
 
 Mar 4 - 10th 
 
