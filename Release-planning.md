@@ -1,4 +1,4 @@
-Feb 5 - 9th
+Feb 5 - 9th (DONE)
 1. Figuring out internal schedule 
 2. Half of use cases 
 3. Start UI diagram
