@@ -232,3 +232,51 @@ As a task requester, I want to edit the details for any one of my tasks.
 </tr>
 </table>
 
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Delete a task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requestor</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requester can delete a task they have posted.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>When viewing a task details, pressing the delete button.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>Task requester wants to delete a task.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The selected task is deleted.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>Requester opens a task to be viewed.</li>
+<li>Requester presses delete button.</li>
+<li>App confirms that requester wants to delete selected task.</li>
+<li>Upon confirmation, selected app is deleted.</li>
+<li>The requester is brought back to their home page.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 01.04.01: As a task requester, I want to delete a task of mine.</td>
+</tr>
+</table>
