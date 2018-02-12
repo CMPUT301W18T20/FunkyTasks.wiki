@@ -15,7 +15,7 @@ Feb 18 - 23th ** Reading Week **
 2. Unit tests 
 3. Clean up user interface 
 4. Start code base 
-     - UC 01.01.01 ADD NAME HERE
+     - UC 01.01.01 
      - UC 01.02.01
      - UC 01.03.01
      - UC 01.04.01
@@ -43,24 +43,24 @@ Mar 4 - 10th
 7. UC 05.07.01
 
 Mar 11 - 17th 
-- Fix any remaining bugs
-- Catch up with code needed
-- Code documentation
-- Test cases
-- update UML diagram
-- update info sources
+1. Fix any remaining bugs
+2. Catch up with code needed
+3. Code documentation
+4. Test cases
+5. update UML diagram
+6. update info sources
 
 Mar 18 - 24th **P4 due(Monday 19th)** 
-- UC 06.01.01
-- UC 06.02.01
-- UC 07.01.01
-- UC 07.02.01
+1. UC 06.01.01
+2. UC 06.02.01
+3. UC 07.01.01
+4. UC 07.02.01
 
 Mar 25 - 31st 
-- UC 08.01.01
-- UC 09.01.01
-- UC 09.02.01
-- UC 09.03.01
+1. UC 08.01.01
+2. UC 09.01.01
+3. UC 09.02.01
+4. UC 09.03.01
 
 Apr 1st - 7th 
 1. UC 10.01.01
@@ -79,3 +79,16 @@ Apr 8 - 10th **P5 due(Monday 9th)**
 
 
 Tue, Apr 10 live Demo 
+
+
+
+External Schedule
+## Project Part 2
+* Requirements Specification: Describe, using detailed textual use cases, the tasks for using the application. Number the use cases.
+* User Interface Mockup and Storyboard:
+Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, provide storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Enter this information in your team wiki.
+* Release Planning:
+Plan the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. This will be used to help track progress on completing the requirements. You must have some server connectivity working by project part 4.
+* Glossary and Information Sources:
+Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products. Enter this information in your team wiki. Please clearly state the open source license for your project.
+
