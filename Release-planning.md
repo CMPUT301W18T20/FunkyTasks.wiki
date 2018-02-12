@@ -124,7 +124,7 @@ Plan the major use cases and user stories that need to be done for project part 
 * Reuse Statement:
 Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki.
 
-##Project part 5
+## Project part 5
 
 * Addressing feedback:
 Address any TA feedback on the previous project part.
