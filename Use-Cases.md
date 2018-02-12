@@ -337,6 +337,7 @@ As a task requester, I want to delete a task of mine.</td>
 As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).</td>
 </tr>
 </table>
+
 ## UC 02.02.01
 <table>
 <tr>
@@ -384,4 +385,5 @@ As a task requester or provider, I want to view all the details for a given task
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.</td>
 </tr>
 </table>
+
 ## UC 03.01.01
