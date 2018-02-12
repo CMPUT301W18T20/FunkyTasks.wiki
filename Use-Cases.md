@@ -43,6 +43,7 @@ Use Cases
 </tr>
 </table>
 
+## UC 01.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -101,7 +102,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 </table>
 
-
+## UC 01.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -164,6 +165,8 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 </td>
 </tr>
 </table>
+
+## UC 01.03.01
 <table>
 <tr>
 <th>Item</th>
@@ -231,7 +234,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 </td>
 </tr>
 </table>
-
+## UC 01.04.01
 <table>
 <tr>
 <th>Item</th>
@@ -282,6 +285,7 @@ As a task requester, I want to delete a task of mine.</td>
 </tr>
 </table>
 
+## UC 02.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -333,7 +337,7 @@ As a task requester, I want to delete a task of mine.</td>
 As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).</td>
 </tr>
 </table>
-
+## UC 02.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -380,3 +384,4 @@ As a task requester or provider, I want to view all the details for a given task
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.</td>
 </tr>
 </table>
+## UC 03.01.01
