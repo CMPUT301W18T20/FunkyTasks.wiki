@@ -334,4 +334,49 @@ As a task requester or provider, I want to view all the details for a given task
 </tr>
 </table>
 
-
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Display task status</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester and provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters and providers can view the status of a task.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Passive trigger: when status of item changes, it updates in the details view screen.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>Requester or provider wants to see the status of a task.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>User can see the status of tasks.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>From the “view details” screen, the user can scroll or shift their focus to the “status” display field.</li>
+<li>This field updates as the status of the task changes.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 02.02.01 <br />
+As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.</td>
+</tr>
+</table>
