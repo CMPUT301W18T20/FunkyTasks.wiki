@@ -13,6 +13,16 @@ Feb 18 - 23th ** Reading Week **
 2. Unit tests 
 3. Clean up user interface 
 4. Start code base 
+     - UC 01.01.01 ADD NAME HERE
+     - UC 01.02.01
+     - UC 01.03.01
+     - UC 01.04.01
+     - UC 02.01.01
+     - UC 02.02.01
+     - UC 03.01.01
+     - US 03.02.01
+     - US 03.03.01
+
 5. Peer review forms
 
 Feb 25th - Mar 3rd **P3 due (Monday 26th)**
