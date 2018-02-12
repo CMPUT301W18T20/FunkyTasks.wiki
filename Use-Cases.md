@@ -281,3 +281,57 @@ As a task requester, I want to edit the details for any one of my tasks.
 As a task requester, I want to delete a task of mine.</td>
 </tr>
 </table>
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>View details of task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester and provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters and providers can view the details of any task.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>When a task is pressed from the overall list of tasks, it opens in a new screen with the app details.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>TRequester or provider wants to see the details of a task.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The selected tasks’ details are presented in a new screen.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>A user selects a task.</li>
+<li>The tasks details are opened in a new screen. These details include:
+<ol><li>title</li>
+<li>description</li>
+<li>status</li>
+<li>lowest bid (if any)</li>
+</ol></li> 
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A -- A user can not select a task that does not exist.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 02.01.01 <br />
+As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).</td>
+</tr>
+</table>
+
+
