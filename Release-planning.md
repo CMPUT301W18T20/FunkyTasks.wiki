@@ -20,8 +20,8 @@ Feb 18 - 23th ** Reading Week **
      - UC 02.01.01
      - UC 02.02.01
      - UC 03.01.01
-     - US 03.02.01
-     - US 03.03.01
+     - UC 03.02.01
+     - UC 03.03.01
 
 5. Peer review forms
 
