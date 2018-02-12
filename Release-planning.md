@@ -1,12 +1,12 @@
 Feb 5 - 9th (DONE)
-1. Figuring out internal schedule 
+1. Start creation of internal schedule 
 2. Half of use cases 
 3. Start UI diagram
 
 Feb 11 - 17th **P2 due(Friday 16th)**
 1. All of the use cases 
 2. Finish UI Diagram
-3. Peer review forms 
+3. Finish release planning
 
 Feb 18 - 23th ** Reading Week **
 1. UML diagram 
