@@ -91,66 +91,66 @@ Plan the major use cases and user stories that need to be done for project part 
 Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products. Enter this information in your team wiki. Please clearly state the open source license for your project.
 
 ## Project Part 3
-*Addressing Feedback:
+* Addressing Feedback:
 Address any TA feedback on the previous project part.
 
-*Object-Oriented Analysis and Design:
+* Object-Oriented Analysis and Design:
 Document your initial object-oriented analysis and design using a UML class diagram (or diagrams), focusing on the most important anticipated classes, interfaces, and relationships. Include detail on key attributes and methods. Add notes if the purpose of a class or interface is likely not clear to an outsider. The diagram(s) may be reverse engineered from the code, but must be edited, arranged, and selective (not a raw dump). The diagram(s) must be neat and tidy, and drawn well using computer tools. The diagram(s) must be embedded as image(s) in your team wiki, not linked externally. The diagram(s) will likely evolve.
 
-*Unit Testing:
+* Unit Testing:
 Write runnable unit tests for your model classes. Code is required, and signatures of methods in the model classes must be present, but the full implementation of the model classes need not be complete.
 
 ## Project Part 4
-*Addressing Feedback:
+* Addressing Feedback:
 Address any TA feedback on the previous project part.
 
-*Code Base of Prototype:
+* Code Base of Prototype:
 Your system will be demonstrated in the lab and its source code will be inspected. The code should conform to some consistent coding convention. At this point, your prototype should be implemented to provide something tangible to the user, supporting about half the requirements. Deliver the source code to your source repository.
 
 The code base must be synchronized with the test cases and the requirements spec and the UML diagrams.
 
-*Code Documentation:
+* Code Documentation:
 For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least). Deliver the generated Javadoc documentation to your source repository.
 
-*Test Cases:
+* Test Cases:
 Provide unit tests for your model classes. Provide intent tests for the use cases you support. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
-*Object-Oriented Design:
+* Object-Oriented Design:
 Update your object-oriented design using a UML class diagram (or diagrams), including detail on key attributes and methods. Include notes on the use of design patterns among the classes. The diagram(s) may be reverse engineered from the code, but must be edited, arranged, and selective (not a raw dump). The diagram(s) must be neat and tidy, and drawn well using computer tools and embedded as image(s) in your team wiki. The diagram(s) will likely evolve.
 
-*Release Planning:
+* Release Planning:
 Plan the major use cases and user stories that need to be done for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. It should be clear from the plan the progress towards satisfying all the specified requirements.
 
-*Reuse Statement:
+* Reuse Statement:
 Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki.
 
 ##Project part 5
 
-*Addressing feedback:
+* Addressing feedback:
 Address any TA feedback on the previous project part.
 
-*Code Base of Prototype:
+* Code Base of Prototype:
 Your final system release will be demonstrated in the lab to evaluate the usability of its user interface and the degree to which its functionality fulfills the user's needs. The source code will be inspected. The code should conform to some consistent coding convention. Deliver the updated source code to your source repository. The code base must match the UML. The code base must match the other artifacts of the project.
 
-*Code Documentation:
+* Code Documentation:
 For each source file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least). Deliver the updated generated Javadoc documentation to your source repository.
 
-*Test Cases:
+* Test Cases:
 Provide unit tests for your model classes. Provide intent tests for all the use cases you support. The tests should now generally pass. Deliver the updated test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
-*Requirements Specification:
+* Requirements Specification:
 Provide the updated textual use cases and user stories for the application.
 
-*Object-Oriented Design:
+* Object-Oriented Design:
 Update the structure of your object-oriented design using a UML class diagram (or diagrams), including detail on key attributes and methods. Include notes on the use of design patterns among the classes. The diagram(s) may be reverse engineered from the code, but must be edited, arranged, and selective (not a raw dump). The diagram(s) must be neat and tidy, and drawn well using computer tools and embedded as image(s) in your team wiki.
 
-*Release Planning:
+* Release Planning:
 Your team's release plans will be inspected. It should be clear from the plans the coverage toward satisfying all the specified requirements, the status of your project, and the work done by the team. Note any work that was not done, which would be planned for the "future".
 
-*Reuse Statement:
+* Reuse Statement:
 Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki.
 
-*Demo Presentation: Provide an engaging demo. Make sure your demo presentation is live, not a playback of a recording.
+* Demo Presentation: Provide an engaging demo. Make sure your demo presentation is live, not a playback of a recording.
 
-*Promotional Video:
+* Promotional Video:
 Upload a video demo of your application to youtube or another video sharing site and embed or link to it from the front page of your wiki. This video is meant to promote your application and highlight the key features (in under 5 minutes maximum).
