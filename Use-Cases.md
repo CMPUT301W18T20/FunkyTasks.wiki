@@ -277,7 +277,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 01.01.01 <br />
+<td>US 01.04.01 <br />
 As a task requester, I want to delete a task of mine.</td>
 </tr>
 </table>
