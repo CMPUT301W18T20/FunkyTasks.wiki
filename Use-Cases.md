@@ -388,3 +388,50 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </table>
 
 ## UC 03.01.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Signup</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Create new account</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Click sign up button</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>User clicked sign up button</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>Successfully created new account</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>User click sign up button</li>
+<li>User enter new username and password and contact info</li>
+<li>System check if username exists</li>
+<li>Successfully create a new account</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>Filler</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>Filler</td>
+</tr>
+</table>
