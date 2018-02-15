@@ -9,9 +9,9 @@
 <dt>Task provider</dt>
 <dd>A user who completes a task for another user</dd>
 <dt>Task Title</dt>
-<dd>Name of the task</dd>
+<dd>Name of the task with a maximum length of 30 characters</dd>
 <dt>Task Description</dt>
-<dd>A sentence that describes the task's contents and outline</dd>
+<dd>A paragraph that describes the task's contents and outline. The maximum length of the Task Description is 300 characters</dd>
 <dt>Task Status</dt>
 <dd>The state that the task is currently in. It can be in states: requested, bidded, assigned, or done.</dd>
 <dt>Bid</dt>
