@@ -11,3 +11,15 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
+
+<h2>Glossary</h2>
+<dl>
+<dt>Task</dt>
+<dd>Something a user wants or needs to be completed. Examples include: mowing someone's lawn, driving someone somewhere, etc.</dd>
+<dt>User</dt>
+<dd>A person who is currently using the application. There are two types of users:</dd>
+<dt>Task requester</dt>
+<dd>A user the posts a task to be completed by another user</dd>
+<dt>Task provider</dt>
+<dd>A user who completes a task for another user</dd>
+</dl>
