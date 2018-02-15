@@ -8,7 +8,6 @@
 <dd>A user who posts a task to be completed by another user</dd>
 <dt>Task provider</dt>
 <dd>A user who completes a task for another user</dd>
-each denoted with a title, brief description, and initial status: requested.
 <dt>Task Title</dt>
 <dd>Name of the task</dd>
 <dt>Task Description</dt>
@@ -18,7 +17,6 @@ each denoted with a title, brief description, and initial status: requested.
 <dt>Bid</dt>
 <dd>User's offer in $CAD to a task they want to provide</dd>
 </dl>
-
 
 <h2>License</h2>
 Copyright 2018 CMPUT301W18T20
