@@ -55,8 +55,8 @@
 2. Catch up with code needed
 3. Code documentation
 4. Test cases
-5. update UML diagram
-6. update info sources
+5. Update UML diagram
+6. Update info sources
 
 ***
 
