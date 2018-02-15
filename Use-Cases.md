@@ -1026,7 +1026,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 </tr>
 <tr>
 <td>Name</td>
-<td>Show bid for posted task</td>
+<td>Show Bid for Posted Task</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1076,7 +1076,7 @@ As a task requester, I want to view the bids on one of my tasks.</td>
 </tr>
 <tr>
 <td>Name</td>
-<td>Accept a bid for posted task</td>
+<td>Accept Bid for Posted Task</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1129,7 +1129,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 </tr>
 <tr>
 <td>Name</td>
-<td>Decline a bid for a posted task</td>
+<td>Decline Bid for a Posted Task</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1234,7 +1234,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 </tr>
 <tr>
 <td>Name</td>
-<td>View Details of Assigned Task</td>
+<td>View Assigned Task Details</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1351,7 +1351,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 <tr>
 <td>Name</td>
-<td>Requester Set Task to Requested </td>
+<td>Set Task Status to "Requested"</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1574,7 +1574,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 </tr>
 <tr>
 <td>Name</td>
-<td>PhotoSize</td>
+<td>Limit Photo Size</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1626,7 +1626,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.</td>
 </tr>
 <tr>
 <td>Name</td>
-<td>GeoDetails</td>
+<td>Specify Geolocation</td>
 </tr>
 <tr>
 <td>Actors</td>
