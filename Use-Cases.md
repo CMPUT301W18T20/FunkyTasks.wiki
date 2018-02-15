@@ -436,7 +436,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 </table>
 
-##UC 4.01.01
+## UC 4.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -488,7 +488,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 </tr>
 </table>
 
-##UC 4.02.01
+## UC 4.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -545,7 +545,7 @@ As a task provider, I want search results to show each task with its task reques
 </tr>
 </table>
 
-##UC 5.01.01
+## UC 5.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -595,7 +595,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 </table>
 
-##UC 5.02.01
+## UC 5.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -649,7 +649,7 @@ As a task provider, I want to view a list of tasks with status: requested or bid
 </tr>
 </table>
 
-##UC 5.03.01
+## UC 5.03.01
 <table>
 <tr>
 <th>Item</th>
@@ -698,7 +698,7 @@ As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 </table>
 
-##UC 5.04.01
+## UC 5.04.01
 <table>
 <tr>
 <th>Item</th>
@@ -746,7 +746,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 </tr>
 </table>
 
-##UC 5.05.01
+## UC 5.05.01
 <table>
 <tr>
 <th>Item</th>
@@ -796,7 +796,7 @@ As a task requester, I want to view the bids on one of my tasks.</td>
 </tr>
 </table>
 
-##UC 5.06.01
+## UC 5.06.01
 <table>
 <tr>
 <th>Item</th>
@@ -849,7 +849,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 </tr>
 </table>
 
-##UC 5.07.01
+## UC 5.07.01
 <table>
 <tr>
 <th>Item</th>
