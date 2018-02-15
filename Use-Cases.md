@@ -694,3 +694,199 @@ As a task provider, I want to view a list of tasks with status: requested or bid
 As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 </table>
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>NRequester View Task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requester can view a list of tasks with the bidding status of each task.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Task requester clicks the view tasks button.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td><li>The task requester wants to view the list of tasks with status.</li></td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>Task requester sees the list of the tasks with status.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The task requester clicks on the my tasks tab.</li>
+<li>It shows the list of tasks with bidding status, with one or more bids on each task.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>The task requester does not have any bids on the task.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 05.04.01<br />
+As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Show bid for posted task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters can see the bids made on a posted task.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The requester navigates to the personal task page using button or notification.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td><li>The requester wants to see the bids made on their post.</li></td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The requester has a viewable list of bids made on their post.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The requester heads into their personal task activity.</li>
+<li>They navigate into their posted tasks page/tab.</li>
+<li>The list of tasks pops up and on click, a task detail activity  revealing the task details and bids shows up.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td><ol><li>There is no task.</li>
+<li>There are no bids.</li></ol></td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 05.05.01<br />
+As a task requester, I want to view the bids on one of my tasks.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Accept a bid for posted task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters can accept a bid on a posted task.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The requester presses on a bid to accept it.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td><li>The requester wants to accept a bid on their task details page.</li></td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The requester accepts a bid, in turn changing the state of the task, which in turn prevents more bids on the task and clears non-accepted bids.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The requester clicks on a bid they like on the task details page.</li>
+<li>The page asks for confirmation.</li>
+<li>On click “yes” the task details page is updated and the state of the task is changed as well.</li>
+<li>User can navigate their task list to find the state of the task to have changed to “assigned”.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td><ol><li>There are no bids.</li>
+<li>There is no task.</li>
+<li>The task is already assigned or completed.</li>
+</ol></td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 05.06.01<br />
+As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Decline a bid for a posted task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters can decline a bid.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The requester doesn’t click on the bid.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td><<li>The requester wants to decline a bid on the task details page.</li></td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
+<li>The user doesn’t click on a bid that they don’t want to accept.</li>
+<li>The task state remains in progress.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>There is no task.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 05.07.01<br />
+As a task requester, I want to decline a bid on one of my tasks.</td>
+</tr>
+</table>
