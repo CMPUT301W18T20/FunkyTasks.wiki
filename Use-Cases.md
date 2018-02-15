@@ -90,6 +90,12 @@ Added on eClass Feb 14:
 <td>US 01.01.01 <br />
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
+US 01.01.02 
+As a task requester, I want the maximum length of the task title to be at least 30 characters.
+
+US 01.01.03 
+As a task requester, I want the maximum length of the task description to be at least 300 characters.
+
 US 08.01.01 <br />
 As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
 
