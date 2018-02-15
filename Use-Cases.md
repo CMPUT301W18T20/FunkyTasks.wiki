@@ -1244,44 +1244,46 @@ As a task requester or provider, I want to view any attached photograph for a ta
 </tr>
 <tr>
 <td>Name</td>
-<td>Decline a bid for a posted task</td>
+<td>PhotoSize</td>
 </tr>
 <tr>
 <td>Actors</td>
-<td>Task requester</td>
+<td>Sys admin</td>
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task requesters can decline a bid.</td>
+<td>Have a limited picture upload size set by sys admin.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The requester doesn’t click on the bid.</td>
+<td>Embed photographs by the user for their tasks.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The requester wants to decline a bid on the task details page.</td>
+<td>The photographs do not have a fixed size and the user can upload a gif.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+<td>The limit for postable photographs becomes 56536 bytes.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
-<li>The user doesn’t click on a bid that they don’t want to accept.</li>
-<li>The task state remains in progress.</li>
+<td><ol><li>TUser tries to upload massive photograph.</li>
+<li>System rejects it because it’s too big.</li>
+<li>Sys admin sets this restriction in code.</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>There is no task.</td>
+<td><ol><li>There is no photo.</li>
+<li>There is no user.</li>
+<li>There is no sys admin.</li></ol></td>
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 05.07.01<br />
-As a task requester, I want to decline a bid on one of my tasks.</td>
+<td>US 09.03.01<br />
+As a sys admin, I want each photograph to be under 65536 bytes in size.</td>
 </tr>
 </table>
 
@@ -1293,7 +1295,7 @@ As a task requester, I want to decline a bid on one of my tasks.</td>
 </tr>
 <tr>
 <td>Name</td>
-<td>Decline a bid for a posted task</td>
+<td>GeoDetails</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1301,35 +1303,37 @@ As a task requester, I want to decline a bid on one of my tasks.</td>
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task requesters can decline a bid.</td>
+<td>To be able to input geolocation details for task using maps API.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The requester doesn’t click on the bid.</td>
+<td>In the task details, task requester can edit location details.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The requester wants to decline a bid on the task details page.</td>
+<td>The task details has no information about geodetails.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+<td>The task details has been edited by requester to have geodetails.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
-<li>The user doesn’t click on a bid that they don’t want to accept.</li>
-<li>The task state remains in progress.</li>
+<td><ol><li>Requester navigates to task details page.</li>
+<li>Requester clicks on some kind of edit button.</li>
+<li>Requester selects geodetails using maps API integration.</li>
+<li>Requester sets the details for task takers to see.</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>There is no task.</td>
+<td><ol><li>Requester wants to be contacted about details.</li>
+<li>Requester does not want to reveal geodetails.</li></ol></td>
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 05.07.01<br />
-As a task requester, I want to decline a bid on one of my tasks.</td>
+<td>US 10.01.01<br />
+As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.</td>
 </tr>
 </table>
