@@ -15,7 +15,7 @@
 <dt>Task Status</dt>
 <dd>The state that the task is currently in. It can be in states: requested, bidded, assigned, or done.</dd>
 <dt>Bid</dt>
-<dd>User's offer in $ to a task they want to provide.</dd>
+<dd>User's offer in $X.XX to a task they want to provide.</dd>
 <dt>Funkiness</dt>
 <dd>User's overall ability to deliver on any given task</dd>
 </dl>
