@@ -1,14 +1,21 @@
 # Use Cases
 
 TO-DO:
+
+Incomplete UC:
 - UC 3.01.01
 - UC 3.02.01
 - UC 3.03.01
 - UC 10.02.01
 - UC 10.03.01
+
 - Wow Factor: Password (?)
 
+Added on eClass Feb 14:
+- UC 1.01.02 
+- UC 1.01.03
 
+## Task Basics
 ### UC 01.01.01
 <table>
 <tr>
@@ -68,7 +75,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 </table>
 
-## UC 01.02.01
+### UC 01.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -132,7 +139,7 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 </tr>
 </table>
 
-## UC 01.03.01
+### UC 01.03.01
 <table>
 <tr>
 <th>Item</th>
@@ -201,7 +208,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 </tr>
 </table>
 
-## UC 01.04.01
+### UC 01.04.01
 <table>
 <tr>
 <th>Item</th>
@@ -252,7 +259,8 @@ As a task requester, I want to delete a task of mine.</td>
 </tr>
 </table>
 
-## UC 02.01.01
+## Task Details
+### UC 02.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -305,7 +313,7 @@ As a task requester or provider, I want to view all the details for a given task
 </tr>
 </table>
 
-## UC 02.02.01
+### UC 02.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -353,7 +361,8 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 </table>
 
-## UC 03.01.01
+## User Profile
+### UC 03.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -402,7 +411,8 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 </table>
 
-## UC 4.01.01
+## Searching
+### UC 4.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -454,7 +464,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 </tr>
 </table>
 
-## UC 4.02.01
+### UC 4.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -511,7 +521,8 @@ As a task provider, I want search results to show each task with its task reques
 </tr>
 </table>
 
-## UC 5.01.01
+## Task Bidding
+### UC 5.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -561,7 +572,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 </table>
 
-## UC 5.02.01
+### UC 5.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -615,7 +626,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 </tr>
 </table>
 
-## UC 5.03.01
+### UC 5.03.01
 <table>
 <tr>
 <th>Item</th>
@@ -664,7 +675,7 @@ As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 </table>
 
-## UC 5.04.01
+### UC 5.04.01
 <table>
 <tr>
 <th>Item</th>
@@ -712,7 +723,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 </tr>
 </table>
 
-## UC 5.05.01
+### UC 5.05.01
 <table>
 <tr>
 <th>Item</th>
@@ -762,7 +773,7 @@ As a task requester, I want to view the bids on one of my tasks.</td>
 </tr>
 </table>
 
-## UC 5.06.01
+### UC 5.06.01
 <table>
 <tr>
 <th>Item</th>
@@ -815,7 +826,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 </tr>
 </table>
 
-## UC 5.07.01
+### UC 5.07.01
 <table>
 <tr>
 <th>Item</th>
@@ -864,7 +875,8 @@ As a task requester, I want to decline a bid on one of my tasks.</td>
 </tr>
 </table>
 
-## UC 6.01.01
+## Task Assigned
+### UC 6.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -919,7 +931,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 </tr>
 </table>
 
-## UC 6.02.01
+### UC 6.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -975,7 +987,8 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 </tr>
 </table>
 
-## UC 7.01.01
+## Task Done
+### UC 7.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -1035,7 +1048,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 </table>
 
-## UC 7.02.01
+### UC 7.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -1086,7 +1099,8 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 </table>
 
-## UC 8.01.01
+## Offline Behaviour
+### UC 8.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -1141,7 +1155,8 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 </table>
 
-## UC 9.01.01
+## Photographs
+### UC 9.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -1193,7 +1208,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 </tr>
 </table>
 
-## UC 9.02.01
+### UC 9.02.01
 <table>
 <tr>
 <th>Item</th>
@@ -1245,7 +1260,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 </tr>
 </table>
 
-## UC 9.03.01
+### UC 9.03.01
 <table>
 <tr>
 <th>Item</th>
@@ -1296,7 +1311,8 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.</td>
 </tr>
 </table>
 
-## UC 10.01.01
+## Geolocation and Maps
+### UC 10.01.01
 <table>
 <tr>
 <th>Item</th>
