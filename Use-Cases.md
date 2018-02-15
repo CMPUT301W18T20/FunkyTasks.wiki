@@ -17,20 +17,27 @@ Added on eClass Feb 14:
 
 # Table of Contents
 
-  * [Task Basics](#task-basics)
-  - 
-  * [Task Details](#task-details)
-  * [User Profile](#user-profile)
-  * [Searching] (#searching)
-  * [Task Bidding] (#task-bidding)
-  * [Task Assigned] (#task-assigned)
-  * [Task Done] (#task-done)
-  * [Offline Behaviour] (#offline-behaviour)
-  * [Photographs] (#photographs)
-  * [Geolocation and Maps] (#geolocation-and-maps)
+  + [Task Basics](#task-basics)
+    - [Add Tasks](#add-tasks)
+    - [Set Task Name Length](#set-task-name-length)
+    - [Set Task Comment Length](#set-task-comment-length)
+    - [View Tasks](#view-tasks)
+    - [Edit Tasks](#edit-tasks)
+    - [Delete Tasks](#delete-tasks)
+
+  + [Task Details](#task-details)
+    - 
+  + [User Profile](#user-profile)
+  + [Searching](#searching)
+  + [Task Bidding](#task-bidding)
+  + [Task Assigned](#task-assigned)
+  + [Task Done](#task-done)
+  + [Offline Behaviour](#offline-behaviour)
+  + [Photographs](#photographs)
+  + [Geolocation and Maps](#geolocation-and-maps)
 
 ## Task Basics <a id="task-basics"></a>
-### UC 01.01.01
+### UC 01.01.01 <a id="add-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -38,7 +45,7 @@ Added on eClass Feb 14:
 </tr>
 <tr>
 <td>Name</td>
-<td>Add Task</td>
+<td>Add Tasks</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -89,7 +96,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 </table>
 
-### UC 01.01.02
+### UC 01.01.02 <a id="set-task-name-length"></a>
 
 <table>
 <tr>
@@ -98,7 +105,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 <tr>
 <td>Name</td>
-<td>Set task name length</td>
+<td>Set Task Name Length</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -151,7 +158,7 @@ As a task requester, I want the maximum length of the task title to be at least 
 </tr>
 </table>
 
-### UC 01.01.03
+### UC 01.01.03 <a id="set-task-comment-length"></a>
 
 <table>
 <tr>
@@ -160,7 +167,7 @@ As a task requester, I want the maximum length of the task title to be at least 
 </tr>
 <tr>
 <td>Name</td>
-<td>Set task comment length</td>
+<td>Set Task Comment Length</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -213,7 +220,7 @@ As a task requester, I want the maximum length of the task description to be at 
 </tr>
 </table>
 
-### UC 01.02.01
+### UC 01.02.01 <a id="view-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -277,7 +284,7 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 </tr>
 </table>
 
-### UC 01.03.01
+### UC 01.03.01 <a id="edit-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -286,7 +293,7 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 <tr>
 <td>Name</td>
 <td>
-Edit Task
+Edit Tasks
 </td>
 </tr>
 <tr>
@@ -346,7 +353,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 </tr>
 </table>
 
-### UC 01.04.01
+### UC 01.04.01 <a id="delete-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -354,7 +361,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 </tr>
 <tr>
 <td>Name</td>
-<td>Delete a task</td>
+<td>Delete Tasks</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -398,7 +405,7 @@ As a task requester, I want to delete a task of mine.</td>
 </table>
 
 ## Task Details <a id="task-details"></a>
-### UC 02.01.01
+### UC 02.01.01 <a id="view-task-details"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -406,7 +413,7 @@ As a task requester, I want to delete a task of mine.</td>
 </tr>
 <tr>
 <td>Name</td>
-<td>View details of task</td>
+<td>View Task Details</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -451,7 +458,7 @@ As a task requester or provider, I want to view all the details for a given task
 </tr>
 </table>
 
-### UC 02.02.01
+### UC 02.02.01 <a id="display-task-status"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -459,7 +466,7 @@ As a task requester or provider, I want to view all the details for a given task
 </tr>
 <tr>
 <td>Name</td>
-<td>Display task status</td>
+<td>Display Task Status</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -500,7 +507,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </table>
 
 ## User Profile <a id="user-profile"></a>
-### UC 03.01.01
+### UC 03.01.01 
 <table>
 <tr>
 <th>Item</th>
@@ -550,7 +557,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </table>
 
 ## Searching <a id="searching"></a>
-### UC 4.01.01
+### UC 4.01.01 <a id="search-for-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -602,7 +609,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 </tr>
 </table>
 
-### UC 4.02.01
+### UC 4.02.01 <a id="show-task-details"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -660,7 +667,7 @@ As a task provider, I want search results to show each task with its task reques
 </table>
 
 ## Task Bidding <a id="task-bidding"></a>
-### UC 5.01.01 
+### UC 5.01.01 <a id="bid-on-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -710,7 +717,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 </table>
 
-### UC 5.02.01
+### UC 5.02.01 <a id="provider-view-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -764,7 +771,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 </tr>
 </table>
 
-### UC 5.03.01
+### UC 5.03.01 <a id="notify-of-bid"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -813,7 +820,7 @@ As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 </table>
 
-### UC 5.04.01
+### UC 5.04.01 <a id="requester-view-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -821,7 +828,7 @@ As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 <tr>
 <td>Name</td>
-<td>Requester View Task</td>
+<td>Requester View Tasks</td>
 </tr>
 <tr>
 <td>Actors</td>
