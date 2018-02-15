@@ -1,47 +1,4 @@
-Use Cases
-
-<table>
-<tr>
-<th>Item</th>
-<th>Description</th>
-</tr>
-<tr>
-<td>Name</td>
-<td>Filler</td>
-</tr>
-<tr>
-<td>Actors</td>
-<td>Filler</td>
-</tr>
-<tr>
-<td>Goal</td>
-<td>Filler</td>
-</tr>
-<tr>
-<td>Trigger</td>
-<td>Filler</td>
-</tr>
-<tr>
-<td>Precondition</td>
-<td>Filler</td>
-</tr>
-<tr>
-<td>Postcondition</td>
-<td>Filler</td>
-</tr>
-<tr>
-<td>Basic Flow</td>
-<td>Filler</td>
-</tr>
-<tr>
-<td>Exceptions</td>
-<td>Filler</td>
-</tr>
-<tr>
-<td>Related User Stories</td>
-<td>Filler</td>
-</tr>
-</table>
+# Use Cases
 
 ## UC 01.01.01
 <table>
@@ -1066,5 +1023,307 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 <td>Related User Stories</td>
 <td>US 07.01.01<br />
 As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.</td>
+</tr>
+</table>
+
+## UC 7.02.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Requester Set Task to Requested </td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>TTask requester can set the status of a task to requested.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Task requester clicks on edit button of the task.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The task has the previous (“assigned”) status.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The status of the task is set to “requested”.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The task requester clicks on the edit button of the task.</li>
+<li>It shows the details of of the task with the previous status.</li>
+<li>The task requester taps on status.</li>
+<li>The task requester changes the status to requested.</li>
+<li>The task requester clicks on save.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 07.02.01<br />
+As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.</td>
+</tr>
+</table>
+
+## UC 8.01.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Offline Add or Edit</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Add or edit when the device is not connected to network, then synchronize once it is connected.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The requester clicks on add or edit while offline.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The device is offline.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td><li>The changes are synchronized.</li>
+<li>The deviance is connected to the internet.</li></td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The task requester clicks on: <ol>
+<li>Edit button for a task.</li>
+<li>Add button for a new task.</li></ol></li>
+<li>The task requester edits/adds the title of the task.</li>
+<li>The task requester edits/adds a brief description of the task.</li>
+<li>The task requester sets the status of the task.</li>
+<li>The device connects to the network.</li>
+<li>All the changes is synchronized.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>The task is not able to synchronize after connected to the network .</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 08.01.01<br />
+As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.</td>
+</tr>
+</table>
+
+# UC 9.01.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Decline a bid for a posted task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters can decline a bid.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The requester doesn’t click on the bid.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The requester wants to decline a bid on the task details page.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
+<li>The user doesn’t click on a bid that they don’t want to accept.</li>
+<li>The task state remains in progress.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>There is no task.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 05.07.01<br />
+As a task requester, I want to decline a bid on one of my tasks.</td>
+</tr>
+</table>
+
+## UC 9.02.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Decline a bid for a posted task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters can decline a bid.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The requester doesn’t click on the bid.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The requester wants to decline a bid on the task details page.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
+<li>The user doesn’t click on a bid that they don’t want to accept.</li>
+<li>The task state remains in progress.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>There is no task.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 05.07.01<br />
+As a task requester, I want to decline a bid on one of my tasks.</td>
+</tr>
+</table>
+
+## UC 9.03.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Decline a bid for a posted task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters can decline a bid.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The requester doesn’t click on the bid.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The requester wants to decline a bid on the task details page.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
+<li>The user doesn’t click on a bid that they don’t want to accept.</li>
+<li>The task state remains in progress.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>There is no task.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 05.07.01<br />
+As a task requester, I want to decline a bid on one of my tasks.</td>
+</tr>
+</table>
+
+## UC 10.01.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Decline a bid for a posted task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters can decline a bid.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The requester doesn’t click on the bid.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The requester wants to decline a bid on the task details page.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
+<li>The user doesn’t click on a bid that they don’t want to accept.</li>
+<li>The task state remains in progress.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>There is no task.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 05.07.01<br />
+As a task requester, I want to decline a bid on one of my tasks.</td>
 </tr>
 </table>
