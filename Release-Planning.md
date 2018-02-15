@@ -147,7 +147,7 @@ Document instances of software reuse. Give proper credit to the original develop
 
 ***
 
-## Project part 5
+## Project Part 5
 
 * Addressing feedback:
 Address any TA feedback on the previous project part.
