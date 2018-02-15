@@ -1,16 +1,16 @@
 # Internal Schedule
 
-Feb 5 - 9th (DONE)
+**February 5, 2018 - February 9, 2018**
 1. Start creation of internal schedule 
 2. Half of use cases 
 3. Start UI diagram
 
-Feb 11 - 17th **P2 due(Friday 16th)**
+**February 11, 2018 - February 17, 2018** _(Project Part 2 due Friday February 16, 2018)_
 1. All of the use cases 
 2. Finish UI Diagram
 3. Finish release planning
 
-Feb 18 - 23th ** Reading Week **
+**February 18,2018 - February 23, 2018** _(Reading Week)_
 1. UML diagram 
 2. Unit tests 
 3. Clean up user interface 
@@ -25,13 +25,11 @@ Feb 18 - 23th ** Reading Week **
 12. UC 03.03.01
 13. Peer review forms
 
-Feb 25th - Mar 3rd **P3 due (Monday 26th)**
-
+**February 25, 2018 - March 3, 2018** _(Project Part 3 due Monday February 26, 2018)_
 1. UC 04.01.01
 2. UC 04.02.01
 
-Mar 4 - 10th 
-
+**March 4, 2018 - March 10, 2018** 
 1. UC 05.01.01
 2. UC 05.02.01
 3. UC 05.03.01
@@ -40,7 +38,7 @@ Mar 4 - 10th
 6. UC 05.06.01
 7. UC 05.07.01
 
-Mar 11 - 17th 
+**March 11, 2018 - March 17, 2018**
 1. Fix any remaining bugs
 2. Catch up with code needed
 3. Code documentation
@@ -48,19 +46,19 @@ Mar 11 - 17th
 5. update UML diagram
 6. update info sources
 
-Mar 18 - 24th **P4 due(Monday 19th)** 
+**March 18, 2018 - March 24, 2018** _(Project Part 4 due Monday March 19, 2018)_
 1. UC 06.01.01
 2. UC 06.02.01
 3. UC 07.01.01
 4. UC 07.02.01
 
-Mar 25 - 31st 
+**March 25, 2018 - March 31, 2018**
 1. UC 08.01.01
 2. UC 09.01.01
 3. UC 09.02.01
 4. UC 09.03.01
 
-Apr 1st - 7th 
+**April 1, 2018 - April 7, 2018**
 1. UC 10.01.01
 2. UC 10.02.01
 3. UC 10.03.01
@@ -69,15 +67,12 @@ Apr 1st - 7th
 6. Test Cases
 7. Update UML and sources
 
-Apr 8 - 10th **P5 due(Monday 9th)** 
+**April 8, 2018 - April 10, 2018** _(Project Part 5 due Monday April 9, 2018)_
 1. Practise demo
 2. Fix any bugs from last week
 3. Update any info from previous project parts
 4. Document code
-
-
-Tue, Apr 10 live Demo 
-
+5. Live Demo _(April 10, 2018)_
 
 # External Schedule
 
