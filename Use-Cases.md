@@ -718,7 +718,7 @@ As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td><li>The task requester wants to view the list of tasks with status.</li></td>
+<td>The task requester wants to view the list of tasks with status.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
@@ -765,7 +765,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 </tr>
 <tr>
 <td>Precondition</td>
-<td><li>The requester wants to see the bids made on their post.</li></td>
+<td>The requester wants to see the bids made on their post.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
@@ -814,7 +814,7 @@ As a task requester, I want to view the bids on one of my tasks.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td><li>The requester wants to accept a bid on their task details page.</li></td>
+<td>The requester wants to accept a bid on their task details page.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
@@ -866,7 +866,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 </tr>
 <tr>
 <td>Precondition</td>
-<td><<li>The requester wants to decline a bid on the task details page.</li></td>
+<td>The requester wants to decline a bid on the task details page.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
