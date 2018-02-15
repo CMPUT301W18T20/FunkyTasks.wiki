@@ -9,8 +9,7 @@ Incomplete UC:
 - UC 10.02.01
 - UC 10.03.01
 
-- Wow Factor: Password (?)
-
+- Wow Factor: Rating system 
 Added on eClass Feb 14:
 - UC 1.01.02 
 - UC 1.01.03
@@ -157,6 +156,13 @@ The error message will help the user properly fill out the task information</td>
 <td>Related User Stories</td>
 <td>US 01.01.02 <br />
 As a task requester, I want the maximum length of the task title to be at least 30 characters.
+
+US 01.01.01 <br />
+As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+
+US 01.03.01 <br />
+As a task requester, I want to edit the details for any one of my tasks.
+
 </td>
 </tr>
 </table>
@@ -219,6 +225,12 @@ The error message will help the user properly fill out the task information</td>
 <td>Related User Stories</td>
 <td>US 01.01.03 <br />
 As a task requester, I want the maximum length of the task description to be at least 300 characters.
+
+US 01.03.01 <br />
+As a task requester, I want to edit the details for any one of my tasks.
+
+US 01.01.01 <br />
+As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 </td>
 </tr>
 </table>
@@ -1522,3 +1534,12 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.</td>
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.</td>
 </tr>
 </table>
+
+
+###WOW factor proposcal 
+
+Ratings system for each user that depicts their overall 
+funkiness on a scale from 0 to 7 bananas. 
+Each task requester would give a provider their rating when
+they are done the requested task based on the requester's 
+judgement for how well the provider did their job.
