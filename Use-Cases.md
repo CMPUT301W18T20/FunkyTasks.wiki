@@ -1,42 +1,50 @@
-# Use Cases
-
-TO-DO:
-
-Incomplete UC:
-- UC 3.01.01
-- UC 3.02.01
-- UC 3.03.01
-- UC 10.02.01
-- UC 10.03.01
-
-- Wow Factor: Rating system 
-Added on eClass Feb 14:
-- UC 1.01.02 
-- UC 1.01.03
-
 # Table of Contents
 
   + [Task Basics](#task-basics)
-    - [Add Tasks](#add-tasks)
-    - [Set Task Name Length](#set-task-name-length)
-    - [Set Task Comment Length](#set-task-comment-length)
-    - [View Tasks](#view-tasks)
-    - [Edit Tasks](#edit-tasks)
-    - [Delete Tasks](#delete-tasks)
-
+    - [UC 01.01.01: Add Tasks](#add-tasks)
+    - [UC 01.01.02: Set Task Name Length](#set-task-name-length)
+    - [UC 01.01.03: Set Task Comment Length](#set-task-comment-length)
+    - [UC 01.02.01: View Tasks](#view-tasks)
+    - [UC 01.03.01: Edit Tasks](#edit-tasks)
+    - [UC 01.04.01: Delete Tasks](#delete-tasks)
   + [Task Details](#task-details)
-    - 
+    - [UC 02.01.01: View Task Details](#view-task-details)
+    - [UC 02.02.01: Display Task Status](#display-task-status)
   + [User Profile](#user-profile)
+    - [UC 03.01.01: Create Profile](#create-profile)
+    - [UC 03.02.01: Edit Contact Information](#edit-contact-information)
+    - [UC 03.03.01: Retrieve Contact Information](#retrieve-contact-information)
   + [Searching](#searching)
+    - [UC 04.01.01: Search for Tasks](#search-for-tasks)
+    - [UC 04.02.01: Show Task Details](#show-task-details)
   + [Task Bidding](#task-bidding)
+    - [UC 05.01.01: Bid on Tasks](#bid-on-tasks)
+    - [UC 05.02.01: Provider View Tasks](#provider-view-tasks)
+    - [UC 05.03.01: Notify of Bid](#notify-of-bid)
+    - [UC 05.04.01: Requester View Tasks](#requester-view-tasks)
+    - [UC 05.05.01: Show Bid for Posted Task](#show-bid-for-posted-task)
+    - [UC 05.06.01: Accept Bid for Posted Task](#accept-bid-for-posted-task)
+    - [UC 05.07.01: Decline Bid for Posted Task](#decline-bid-for-posted-task)
   + [Task Assigned](#task-assigned)
+    - [UC 06.01.01: View Assigned Task List](#view-assigned-task-list)
+    - [UC 06.02.01: View Assigned Task Details](#view-assigned-task-details)
   + [Task Done](#task-done)
+    - [UC 07.01.01: Set Task Status to "Done"](#set-task-status-to-done)
+    - [UC 07.02.01: Set Task Status to "Requested"](#set-task-status-to-requested)
   + [Offline Behaviour](#offline-behaviour)
+    - [UC 08.01.01: Offline Add or Edit](#offline-add-or-edit)
   + [Photographs](#photographs)
+    - [UC 09.01.01: Attach Photos](#attach-photos)
+    - [UC 09.02.01: View Photos](#view-photos)
+    - [UC 09.03.01: Limit Photo Size](#limit-photo-size)
   + [Geolocation and Maps](#geolocation-and-maps)
+    - [UC 10.01.01: Specify Geolocation](#specify-geolocation)
+    - [UC 10.02.01: View Task Geolocation](#view-task-geolocation)
+    - [UC 10.03.01: See Map of All Tasks](#see-map-of-all-tasks)
+    
 
 ## Task Basics <a id="task-basics"></a>
-### UC 01.01.01 <a id="add-tasks"></a>
+### UC 01.01.01: Add Tasks <a id="add-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -105,8 +113,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 </tr>
 </table>
 
-### UC 01.01.02 <a id="set-task-name-length"></a>
-
+### UC 01.01.02: Set Task Name Length <a id="set-task-name-length"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -180,8 +187,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 </tr>
 </table>
 
-### UC 01.01.03 <a id="set-task-comment-length"></a>
-
+### UC 01.01.03: Set Task Comment Length <a id="set-task-comment-length"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -248,7 +254,7 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 </tr>
 </table>
 
-### UC 01.02.01 <a id="view-tasks"></a>
+### UC 01.02.01: View Tasks <a id="view-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -312,7 +318,7 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 </tr>
 </table>
 
-### UC 01.03.01 <a id="edit-tasks"></a>
+### UC 01.03.01: Edit Tasks <a id="edit-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -390,7 +396,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 </tr>
 </table>
 
-### UC 01.04.01 <a id="delete-tasks"></a>
+### UC 01.04.01: Delete Tasks <a id="delete-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -442,7 +448,7 @@ As a task requester, I want to delete a task of mine.</td>
 </table>
 
 ## Task Details <a id="task-details"></a>
-### UC 02.01.01 <a id="view-task-details"></a>
+### UC 02.01.01: View Task Details <a id="view-task-details"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -495,7 +501,7 @@ As a task requester or provider, I want to view all the details for a given task
 </tr>
 </table>
 
-### UC 02.02.01 <a id="display-task-status"></a>
+### UC 02.02.01: Display Task Status <a id="display-task-status"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -544,7 +550,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </table>
 
 ## User Profile <a id="user-profile"></a>
-### UC 03.01.01 
+### UC 03.01.01: Create Profile <a id="create-profile"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -552,7 +558,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 <tr>
 <td>Name</td>
-<td>Signup</td>
+<td>Create Profile</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -560,41 +566,148 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 <tr>
 <td>Goal</td>
-<td>Create new account</td>
+<td>Users can create a profile with unique username and contact information.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Click sign up button</td>
+<td>The user clicks on the SIGNUP button and fills out the details.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>User clicked sign up button</td>
+<td>The user's information and profile are not in the system.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>Successfully created new account</td>
+<td>The user's information and profile are in the system.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>User click sign up button</li>
-<li>User enter new username and password and contact info</li>
-<li>System check if username exists</li>
-<li>Successfully create a new account</li>
-</ol>
+<td> 
+<ol> 
+<li>The user clicks on the SIGNUP button.</li>
+<li>He/she fills out contact information.</li>
+<li>He/she clicks on the DONE button.</li>
+</ol
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>Filler</td>
+<td>N/A</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>Filler</td>
+<td>US 03.01.01 <br />
+As a user, I want a profile with a unique username and my contact information.
+</td>
 </tr>
 </table>
 
+### UC 03.02.01: Edit Contact Information <a id="edit-contact-information"></a>
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Edit Contact Information</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Users can edit the contact information in their profiles.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The user clicks on the EDIT button, edits the details.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The user's information and profile are not edited.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The user's information and profile are edited.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>The user clicks on the EDIT button.</li>
+<li>He/she edits the details.</li>
+<li>He/she clicks on the UPDATE button.</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 03.02.01 <br />
+As a user, I want to edit the contact information in my profile.
+</td>
+</tr>
+</table>
+
+### UC 03.03.01: Retrieve Contact Information <a id="retrieve-contact-information"></a>
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Retrieve Contact Information</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>User</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Whenever a username is shown, users can retrieve and see its corresponding contact information.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The user clicks on the username.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The username's information is not shown.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The username's information is shown.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>The user clicks on the username.</li>
+<li>A pop-up dialogue box is displayed on the screen with the username's contact information.</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 03.03.01 <br />
+As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
+</td>
+</tr>
+</table>
+
+
 ## Searching <a id="searching"></a>
-### UC 4.01.01 <a id="search-for-tasks"></a>
+### UC 04.01.01: Search for Tasks <a id="search-for-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -646,7 +759,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 </tr>
 </table>
 
-### UC 4.02.01 <a id="show-task-details"></a>
+### UC 04.02.01: Show Task Details <a id="show-task-details"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -704,7 +817,7 @@ As a task provider, I want search results to show each task with its task reques
 </table>
 
 ## Task Bidding <a id="task-bidding"></a>
-### UC 5.01.01 <a id="bid-on-tasks"></a>
+### UC 05.01.01: Bid on Tasks <a id="bid-on-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -754,7 +867,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 </table>
 
-### UC 5.02.01 <a id="provider-view-tasks"></a>
+### UC 05.02.01: Provider View Tasks <a id="provider-view-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -808,7 +921,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 </tr>
 </table>
 
-### UC 5.03.01 <a id="notify-of-bid"></a>
+### UC 05.03.01: Notify of Bid <a id="notify-of-bid"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -857,7 +970,7 @@ As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 </table>
 
-### UC 5.04.01 <a id="requester-view-tasks"></a>
+### UC 05.04.01: Requester View Tasks <a id="requester-view-tasks"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -905,7 +1018,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 </tr>
 </table>
 
-### UC 5.05.01
+### UC 05.05.01: Show Bid for Posted Task <a id="show-bid-for-posted-task"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -955,7 +1068,7 @@ As a task requester, I want to view the bids on one of my tasks.</td>
 </tr>
 </table>
 
-### UC 5.06.01
+### UC 05.06.01: Accept Bid for Posted Task <a id="accept-bid-for-posted-task"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1008,7 +1121,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 </tr>
 </table>
 
-### UC 5.07.01
+### UC 05.07.01: Decline Bid for Posted Task <a id="decline-bid-for-posted-task"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1058,7 +1171,7 @@ As a task requester, I want to decline a bid on one of my tasks.</td>
 </table>
 
 ## Task Assigned <a id="task-assigned"></a>
-### UC 6.01.01
+### UC 06.01.01: View Assigned Task List <a id="view-assigned-task-list"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1113,7 +1226,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 </tr>
 </table>
 
-### UC 6.02.01
+### UC 06.02.01: View Assigned Task Details <a id="view-assigned-task-details"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1170,7 +1283,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 </table>
 
 ## Task Done <a id="task-done"></a>
-### UC 7.01.01
+### UC 07.01.01: Set Task Status to "Done" <a id="set-task-status-to-done"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1230,7 +1343,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 </table>
 
-### UC 7.02.01
+### UC 07.02.01: Set Task Status to "Requested" <a id="set-task-status-to-requested"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1282,7 +1395,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </table>
 
 ## Offline Behaviour <a id="offline-behaviour"></a>
-### UC 8.01.01
+### UC 08.01.01: Offline Add or Edit <a id="offline-add-or-edit"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1344,7 +1457,7 @@ As a task requester, I want to edit the details for any one of my tasks
 </table>
 
 ## Photographs <a id="photographs"></a>
-### UC 9.01.01
+### UC 09.01.01: Attach Photos <a id="attach-photos"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1401,7 +1514,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 </tr>
 </table>
 
-### UC 9.02.01
+### UC 09.02.01: View Photos <a id="view-photos"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1453,7 +1566,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 </tr>
 </table>
 
-### UC 9.03.01
+### UC 09.03.01: Limit Photo Size <a id="limit-photo-size"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1505,7 +1618,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.</td>
 </table>
 
 ## Geolocation and Maps <a id="geolocation-and-maps"></a>
-### UC 10.01.01
+### UC 10.01.01: Specify Geolocation <a id="specify-geolocation"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1553,6 +1666,109 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.</td>
 <td>Related User Stories</td>
 <td>US 10.01.01<br />
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.</td>
+</tr>
+</table>
+
+### UC 10.02.01: View Task Geolocation <a id="view-task-geolocation"></a>
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>View Task Geolocation</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task Requester and Task Provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>The task requester or provider can view any geo location for a task, on a map.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The task requester or provider clicks on the LOCATION button.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The geolocation of the task is not shown on the screen.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The geolocation of the task is shown on the screen.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>The task requester or provider clicks on the LOCATION button.</li>
+<li>The geolocation of the task is shown on the screen.</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 10.02.01 <br />
+As a task requester or provider, I want to view any geo location for a task, on a map.
+</td>
+</tr>
+</table>
+
+
+### UC 10.03.01: See Map of All Tasks <a id="see-map-of-all-tasks"></a>
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>See Map of All Tasks</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task Provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>The task provider can see a map of all tasks that have locations, with status: requested or bid, that are within 5 km of my current location.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The task provider clicks on the MAP button.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The map of all tasks that are within 5 km of current location is not shown on the screen.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The map of all tasks that are within 5 km of current location is shown on the screen.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>The task provider clicks on the MAP button.</li>
+<li>The map of all tasks that have locations, with status: requested or bid, that are within 5 km of current location is shown on the screen.</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 10.03.01 <br />
+As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bid, that are within 5 km of my current location.
+</td>
 </tr>
 </table>
 
