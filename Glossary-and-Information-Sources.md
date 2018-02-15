@@ -15,7 +15,7 @@
 <dt>Task Status</dt>
 <dd>The state that the task is currently in. It can be in states: requested, bidded, assigned, or done.</dd>
 <dt>Bid</dt>
-<dd>User's offer in $CAD to a task they want to provide</dd>
+<dd>User's offer in $ to a task they want to provide</dd>
 </dl>
 
 <h2>License</h2>
