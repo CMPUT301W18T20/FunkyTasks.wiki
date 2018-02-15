@@ -702,7 +702,7 @@ As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 <tr>
 <td>Name</td>
-<td>NRequester View Task</td>
+<td>Requester View Task</td>
 </tr>
 <tr>
 <td>Actors</td>
