@@ -32,31 +32,31 @@ Added on eClass Feb 14:
 </tr>
 <tr>
 <td>Goal</td>
-<td>Add a task to the current list of tasks</td>
+<td>Add a task to the current list of tasks.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Requester clicks on the add button</td>
+<td>Requester clicks on the add button.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>Requester wishes to add a new task</td>
+<td>Requester wishes to add a new task.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The new task has been added</td>
+<td>The new task has been added.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>Requester clicks on the add new task button </li>
-<li>System brings them to a page where requester can input the name of their task, description, and select the task status to be: requested </li>
-<li>Requester enters name of the task</li>
-<li>Requester enters description of task</li>
-<li>Requester selects status to be “requested”</li>
-<li>Requester clicks the save button</li>
-<li>System brings back requester to main screen of the requester</li>
+<li>Requester clicks on the add new task button. </li>
+<li>System brings them to a page where requester can input the name of their task, description, and select the task status to be: requested. </li>
+<li>Requester enters name of the task.</li>
+<li>Requester enters description of task.</li>
+<li>Requester selects status to be “requested”.</li>
+<li>Requester clicks the save button.</li>
+<li>System brings back requester to main screen of the requester.</li>
 </ol
 </td>
 </tr>
@@ -94,40 +94,40 @@ Task Requester
 <tr>
 <td>Goal</td>
 <td>
-View a list of tasks
+View a list of tasks.
 </td>
 </tr>
 <tr>
 <td>Trigger</td>
 <td>
-Requester clicks their respective button on screen to view tasks
+Requester clicks their respective button on screen to view tasks.
 </td>
 </tr>
 <tr>
 <td>Precondition</td>
 <td>
-Requester wishes to view their list of requested tasks
+Requester wishes to view their list of requested tasks.
 </td>
 </tr>
 <tr>
 <td>Postcondition</td>
 <td>
-Requester is brought to screen where they can see all their tasks
+Requester is brought to screen where they can see all their tasks.
 </td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol> <li>Requester clicks their task button </li>
-<li>System brings them to screen where they can see list of their tasks</li>
-<li>Requester can see the task title</li>
-<li>Requester can see the status of the task</li>
+<td><ol> <li>Requester clicks their task button. </li>
+<li>System brings them to screen where they can see list of their tasks.</li>
+<li>Requester can see the task title.</li>
+<li>Requester can see the status of the task.</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
 <td>
-If there are no requested tasks, the screen would be blank
+If there are no requested tasks, the screen would be blank.
 </td>
 </tr>
 <tr>
@@ -160,37 +160,37 @@ Task Requester
 <tr>
 <td>Goal</td>
 <td>
-Requester edits details of their task
+Requester edits details of their task.
 </td>
 </tr>
 <tr>
 <td>Trigger</td>
 <td>
-User clicks on one of their existing tasks
+User clicks on one of their existing tasks.
 </td>
 </tr>
 <tr>
 <td>Precondition</td>
 <td>
-Requester wishes to edit their existing task
+Requester wishes to edit their existing task.
 </td>
 </tr>
 <tr>
 <td>Postcondition</td>
 <td>
-The screen of all their tasks has been revised to show the changes and the database has been changed also to reflect this
+The screen of all their tasks has been revised to show the changes and the database has been changed also to reflect this.
 </td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>Requester clicks on a existing task</li>
-<li>System brings them to a page where requester can change the name of their task, description, and select the task status to be: requested</li>
-<li>Requester changes name of the task</li>
-<li>Requester changes description of task</li>
-<li>Requester changes status to be “requested”</li>
-<li>Requester clicks the save button</li>
-<li>System brings</li>
-<li>System reflects changes to the database and the view tasks screen showing these changes</li>
+<td><ol><li>Requester clicks on a existing task.</li>
+<li>System brings them to a page where requester can change the name of their task, description, and select the task status to be: requested.</li>
+<li>Requester changes name of the task.</li>
+<li>Requester changes description of task.</li>
+<li>Requester changes status to be “requested”.</li>
+<li>Requester clicks the save button.</li>
+<li>System brings.</li>
+<li>System reflects changes to the database and the view tasks screen showing these changes.</li>
 </ol>
 </td>
 </tr>
