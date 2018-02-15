@@ -1132,7 +1132,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 </table>
 
-# UC 9.01.01
+## UC 9.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -1140,7 +1140,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 <tr>
 <td>Name</td>
-<td>Decline a bid for a posted task</td>
+<td>Attach Photos</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1148,36 +1148,39 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task requesters can decline a bid.</td>
+<td>Task requesters can optionally attach one or more photographs as further viewable details to a task of mine.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The requester doesn’t click on the bid.</td>
+<td>The task requester clicks on the (+) icon, chooses photographs and clicks on the UPLOAD button.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The requester wants to decline a bid on the task details page.</td>
+<td>The task requester wants to optionally attach one or more photographs as further viewable details to a task of mine.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+<td>The task requester has successfully attached one or more photographs as further viewable details to a task of mine.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
-<li>The user doesn’t click on a bid that they don’t want to accept.</li>
-<li>The task state remains in progress.</li>
+<td><ol><li> The task requester clicks on the (+) icon.</li>
+<li>The application gets access to the photos on the phone.</li>
+<li>The task requester selects one or more photographs.</li>
+<li>He/she clicks on the DONE button.</li>
+<li> He/she clicks on the UPLOAD button.</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>There is no task.</td>
+<td>If the task requester has not allowed the application to have access to the photos and clicks on the (+) icon:<ol><li>An error message will pop up: “FunkyTasks does not have access to your photos. To enable access, go on settings.”</li>
+<li>He/she will not be able to upload photos until access is enabled.</li></ol></td>
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 05.07.01<br />
-As a task requester, I want to decline a bid on one of my tasks.</td>
+<td>US 09.01.01<br />
+As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.</td>
 </tr>
 </table>
 
@@ -1189,44 +1192,47 @@ As a task requester, I want to decline a bid on one of my tasks.</td>
 </tr>
 <tr>
 <td>Name</td>
-<td>Decline a bid for a posted task</td>
+<td>View Photos</td>
 </tr>
 <tr>
 <td>Actors</td>
-<td>Task requester</td>
+<td>Task requester and task provider</td>
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task requesters can decline a bid.</td>
+<td>Task requesters and task providers can view any attached photograph for a task.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The requester doesn’t click on the bid.</td>
+<td>The user clicks on the image view.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The requester wants to decline a bid on the task details page.</td>
+<td>The user wants to view any attached photograph for a task.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The requester declines a bid, resulting in continued flow for the task with continued updates to the task. More bids can still be placed.</td>
+<td>The user is able to view any attached photograph for a task.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>The user goes to the task details page to see the bids on the task.</li>
-<li>The user doesn’t click on a bid that they don’t want to accept.</li>
-<li>The task state remains in progress.</li>
+<td><ol><li>The user clicks on the task.</li>
+<li>If there is any attached photograph: <ol>
+<li>The user clicks on the image and the image expands to a full screen size.</li>
+<li>If there is more than one photograph, the user can swipe left to view the rest of the photos.</li>
+<li>Swipe up to go back to the task details display.</li>
+</ol></li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>There is no task.</td>
+<td>N/A</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 05.07.01<br />
-As a task requester, I want to decline a bid on one of my tasks.</td>
+<td>US 09.02.01<br />
+As a task requester or provider, I want to view any attached photograph for a task.</td>
 </tr>
 </table>
 
