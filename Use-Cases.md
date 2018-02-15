@@ -8,7 +8,8 @@ TO-DO:
 - UC 10.03.01
 - Wow Factor: Password (?)
 
-## UC 01.01.01
+
+### UC 01.01.01
 <table>
 <tr>
 <th>Item</th>
@@ -576,7 +577,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task provider can view a list of tasks with the status of each task.</td>
+<td>Task provider can view a list of tasks.</td>
 </tr>
 <tr>
 <td>Trigger</td>
@@ -584,11 +585,11 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The task provider wants to view the list of tasks with status.</td>
+<td>The task provider wants to view the list of tasks.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>Task provider sees the list of the tasks with status.</td>
+<td>Task provider sees the list of the tasks.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
@@ -610,7 +611,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 <tr>
 <td>Related User Stories</td>
 <td>US 05.02.01<br />
-As a task provider, I want to view a list of tasks with status: requested or bidded, that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.</td>
+As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.</td>
 </tr>
 </table>
 
