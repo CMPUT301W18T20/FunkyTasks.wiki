@@ -92,6 +92,9 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 
 US 08.01.01 <br />
 As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
+
+US 09.01.01 <br />
+As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 </td>
 </tr>
 </table>
@@ -349,6 +352,12 @@ N/A
 <td>Related User Stories</td>
 <td>US 01.03.01 <br />
 As a task requester, I want to edit the details for any one of my tasks.
+
+US 08.01.01 <br />
+As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
+
+US 09.01.01 <br />
+As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 </td>
 </tr>
 </table>
