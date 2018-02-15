@@ -71,8 +71,8 @@ Added on eClass Feb 14:
 <td> 
 <ol> 
 <li>Requester clicks on the add new task button. </li>
-<li>System brings them to a page where requester can input the name of their task, description, and select the task status to be: requested. </li>
-<li>Requester enters name of the task.</li>
+<li>System brings them to a page where requester can input the title of their task, description, and select the task status to be: requested. </li>
+<li>Requester enters title of the task.</li>
 <li>Requester enters description of task.</li>
 <li>Requester selects status to be “requested”.</li>
 <li>Requester clicks the save button.</li>
@@ -82,7 +82,9 @@ Added on eClass Feb 14:
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td>If the user inputs more than 30 characters for title: See UC 01.01.02
+If the user inputs more than 300 characters for the description: See UC 01.01.03
+</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
