@@ -601,43 +601,49 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 <tr>
 <td>Name</td>
-<td>Display task status</td>
+<td>Provider View Tasks</td>
 </tr>
 <tr>
 <td>Actors</td>
-<td>Task requester and provider</td>
+<td>Task provider </td>
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task requesters and providers can view the status of a task.</td>
+<td>Task provider can view a list of tasks with the status of each task.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Passive trigger: when status of item changes, it updates in the details view screen.</td>
+<td>PTask provider clicks the view tasks button.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>Requester or provider wants to see the status of a task.</td>
+<td>The task provider wants to view the list of tasks with status.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>User can see the status of tasks.</td>
+<td>Task provider sees the list of the tasks with status.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>From the “view details” screen, the user can scroll or shift their focus to the “status” display field.</li>
-<li>This field updates as the status of the task changes.</li>
+<td><ol><li>The task provider clicks on the my tasks tab.</li>
+<li>It shows the list of tasks with status, requested or bidded with detail. 
+<ol><li>Bidded on tasks:
+<ol><li>Task requester username</li>
+<li>Title</li>
+<li>Status</li>
+<li>Lowest bit so far (if any)</li></ol><li>My bid</li></li>
+</ol></li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td>The provider doesn’t have any tasks.</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 02.02.01 <br />
-As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.</td>
+<td>US 05.02.01<br />
+As a task provider, I want to view a list of tasks with status: requested or bidded, that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.</td>
 </tr>
 </table>
 
@@ -648,32 +654,33 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 <tr>
 <td>Name</td>
-<td>Display task status</td>
+<td>Notify of Bid</td>
 </tr>
 <tr>
 <td>Actors</td>
-<td>Task requester and provider</td>
+<td>Task requester</td>
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task requesters and providers can view the status of a task.</td>
+<td>Notify the task requester when there is a new bid on the request.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Passive trigger: when status of item changes, it updates in the details view screen.</td>
+<td>A task provider bids on a task.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>Requester or provider wants to see the status of a task.</td>
+<td><ol><li>The task is posted by the task requester.</li>
+<li>he task provider bids on the task.</li></ol></td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>User can see the status of tasks.</td>
+<td>A notification is sent to the task requester.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>From the “view details” screen, the user can scroll or shift their focus to the “status” display field.</li>
-<li>This field updates as the status of the task changes.</li>
+<td><ol><li>Task provider bids on the task.</li>
+<li>The notification is sent to the task requester.</li>
 </ol>
 </td>
 </tr>
@@ -683,8 +690,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 02.02.01 <br />
-As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.</td>
+<td>US 05.03.01<br />
+As a task requester, I want to be notified of a bid on my tasks.</td>
 </tr>
 </table>
-
