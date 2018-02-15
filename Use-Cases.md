@@ -1292,7 +1292,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>TUser tries to upload massive photograph.</li>
+<td><ol><li>User tries to upload massive photograph.</li>
 <li>System rejects it because it’s too big.</li>
 <li>Sys admin sets this restriction in code.</li>
 </ol>
