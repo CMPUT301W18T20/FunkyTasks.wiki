@@ -10,6 +10,8 @@
 <dd>A user who completes a task for another user</dd>
 </dl>
 
+
+<h2>License</h2>
 Copyright 2018 CMPUT301W18T20
 
 Licensed under the Apache License, Version 2.0 (the "License");
