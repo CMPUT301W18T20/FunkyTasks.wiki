@@ -19,7 +19,7 @@ limitations under the License.
 <dt>User</dt>
 <dd>A person who is currently using the application. There are two types of users:</dd>
 <dt>Task requester</dt>
-<dd>A user the posts a task to be completed by another user</dd>
+<dd>A user who posts a task to be completed by another user</dd>
 <dt>Task provider</dt>
 <dd>A user who completes a task for another user</dd>
 </dl>
