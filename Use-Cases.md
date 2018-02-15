@@ -82,9 +82,8 @@ Added on eClass Feb 14:
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>If the user inputs more than 30 characters for title: See UC 01.01.02
-If the user inputs more than 300 characters for the description: See UC 01.01.03
-</td>
+<td> <li> If the user inputs more than 30 characters for title: See UC 01.01.02 </li>
+<li>If the user inputs more than 300 characters for the description: See UC 01.01.03</li></td>
 </tr>
 <tr>
 <td>Related User Stories</td>
