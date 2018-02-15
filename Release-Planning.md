@@ -16,8 +16,8 @@
 
 ***
 
-**February 18,2018 - February 23, 2018** _(Reading Week)_
-1. UML diagram 
+**February 18, 2018 - February 23, 2018** _(Reading Week)_
+1. UML diagram  
 2. Unit tests 
 3. Clean up user interface 
 4. UC 01.01.01 
