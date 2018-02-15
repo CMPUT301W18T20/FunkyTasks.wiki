@@ -435,3 +435,256 @@ As a task requester or provider, I want a task to have a status to be one of: re
 <td>Filler</td>
 </tr>
 </table>
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Search for Tasks</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task providers can view all tasks whose description contains the specified keywords.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The task provider types a set of keywords in the SEARCH bar and clicks on the SEARCH button.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The task provider wants to view tasks whose description contains specified keywords.
+If the participant has not searched for any task after the application is refreshed, nothing but the SEARCH bar and the SEARCH button is displayed on the screen.
+Otherwise, some tasks in the list that were searched for beforehand are shown on the screen, with the SEARCH bar and SEARCH button.
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>All tasks whose description contains the specified keywords are presented in a listview, each with status: requested or bid.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li> The task provider enters a set of keywords in the SEARCH bar.</li>
+<li>He/she clicks on the SEARCH button.</li>
+<li> A list of the tasks with the specified keywords will be displayed on the screen, with each task’s status: requested or bid.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>If the task provider clicks on the SEARCH button without typing a set of keywords in the SEARCH bar, an error message will pop up on the screen prompting the participant to enter a keyword / keywords.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 4.01.01<br />
+As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bid, whose description contains all the keywords.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Show Task Details</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task providers can view all tasks whose description contains the specified keywords, each task with its task requester username, title, status, lowest bid so far (if any).</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The task provider types a set of keywords and clicks on the SEARCH button.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The task provider wants search results to show each task with its task requester username, title, status, lowest bid so far (if any).
+If it is the participant’s first time searching for tasks after the application is refreshed, nothing but the SEARCH bar and the SEARCH button is displayed on the screen.
+Otherwise, some tasks in the list that were searched for beforehand are shown on the screen as well, with the SEARCH bar and SEARCH button.
+</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>All tasks whose description contains the specified keywords are presented in a listview, each with its task requester username, title, status, lowest bid so far (if any).</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The task provider enters a set of keywords in the SEARCH bar.</li>
+<li>He/she clicks on the SEARCH button.</li>
+<li>A list of the tasks with the specified keywords will be displayed on the screen, each task with its: 
+<ol><li>Task requester username</li>
+<li>Title</li>
+<li>Status</li>
+<li> Lowest bid so far (if any)</li>
+</ol></li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>If the task provider clicks on the SEARCH button without typing a set of keywords in the SEARCH bar, an error message will pop up on the screen prompting the participant to enter a keyword / keywords.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 4.02.01<br />
+As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Bid on Tasks</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task providers can make a bid on a given task with status: requested or bid, using a monetary amount.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The task provider types a monetary amount on the input box and clicks on the BID button.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The task provider wants to make a bid on a given task with status: requested or bid, using a monetary amount.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The task provider has made a bid on a given task now with status: bid, using a monetary amount.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The task provider clicks on the task on the screen.</li>
+<li>He/she enters a monetary amount on the input box.</li>
+<li>He/she clicks on the BID button.</li>
+<li>The status of the task changes to “bid”.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>The task provider cannot bid on a task if it is requested by him/her.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 5.01.01<br />
+As a task provider, I want to make a bid on a given task with status: requested or bid, using a monetary amount.</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Display task status</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester and provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters and providers can view the status of a task.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Passive trigger: when status of item changes, it updates in the details view screen.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>Requester or provider wants to see the status of a task.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>User can see the status of tasks.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>From the “view details” screen, the user can scroll or shift their focus to the “status” display field.</li>
+<li>This field updates as the status of the task changes.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 02.02.01 <br />
+As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Display task status</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester and provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters and providers can view the status of a task.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Passive trigger: when status of item changes, it updates in the details view screen.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>Requester or provider wants to see the status of a task.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>User can see the status of tasks.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>From the “view details” screen, the user can scroll or shift their focus to the “status” display field.</li>
+<li>This field updates as the status of the task changes.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 02.02.01 <br />
+As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.</td>
+</tr>
+</table>
+
