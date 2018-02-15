@@ -1535,8 +1535,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 </tr>
 </table>
 
-
-###WOW factor proposcal 
+## WOW factor proposal a id="WOW factor proposal"></a> 
 
 Ratings system for each user that depicts their overall 
 funkiness on a scale from 0 to 7 bananas. 
