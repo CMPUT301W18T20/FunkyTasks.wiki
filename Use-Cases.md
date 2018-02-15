@@ -897,3 +897,174 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 As a task requester, I want to decline a bid on one of my tasks.</td>
 </tr>
 </table>
+
+## UC 6.01.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>View Assigned Task List</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Was providers can view list of assigned tasks.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Provider clicks.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>Provider wishes to see their assigned tasks.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>List of assigned tasks are displayed.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>Provider navigates to screen with their assigned tasks.</li>
+<li>System brings up their list of assigned tasks and are displayed.</li>
+<li>The details for that task are displayed.</li>
+<li>The details include:
+<ol><li>Task requester username</li>
+<li>Title</li>
+<li>Status</li>
+<li>Accepted bid/li>
+</ol></li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>If there are no assigned tasks then a blank screen would be shown.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 06.01.01<br />
+As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.</td>
+</tr>
+</table>
+
+## UC 6.02.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>View Details of Assigned Task</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>Task requesters can see the details of a task that has been accepted.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Task requester views details of an accepted task.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>User cannot see details of a given task.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>User can see details of a given task.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>Task requester navigates to screen with the tasks they have posted.</li>
+<li>User selects view for accepted tasks.</li>
+<li>User selects a specific task from the list of posted and accepted tasks.</li>
+<li>The details for that task are displayed.</li>
+<li>The details include:
+<ol><li>Status (set to “assigned”)</li>
+<li>Task provider username</li>
+<li>Title</li>
+<li>Accepted bid</li>
+</ol></li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A - A user cannot see the details of a task that does not exist.</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 06.02.01<br />
+As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.</td>
+</tr>
+</table>
+
+## UC 7.01.01
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Set Task Status to “Done”</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>To change the status of a completed task to “done”.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Task requester changes status of task.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>Task status is “assigned”.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>Task status is “done”.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>Task requester navigates to screen with the tasks they have posted.</li>
+<li>User selects view for accepted tasks.</li>
+<li>User selects a specific task from the list of posted and accepted tasks.</li>
+<li>The details for that task are displayed.</li>
+<li>At the bottom of the screen, there is a button that reads “mark as completed”.</li>
+<li>Upon pressing this button, a popup reading “confirm that this task has been completed” with options “yes” and “no”.</li>
+<li>If the user selects “yes”:<ol>
+<li>The status of the task is changed.</li>
+<li>Its details screen is once again display.</li>
+<li>The “mark as completed” button is gone.</li></ol></li>
+<li>If the user selects “no”:<ol>
+<li>The status of the task is not changed.</li>
+<li>The details screen is displayed again.</li>
+<li>The “mark as completed” button remains active.</li></ol></li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 07.01.01<br />
+As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.</td>
+</tr>
+</table>
