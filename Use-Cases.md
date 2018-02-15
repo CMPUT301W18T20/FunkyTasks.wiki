@@ -75,6 +75,130 @@ As a task requester, I want to add or edit tasks while off the network, and have
 </tr>
 </table>
 
+### UC 01.01.02
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Set task name length</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task Requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>To check the length of a title and make sure it's less than or equal to 30 characters.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Task requester saves a task with a name</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>Name length is unvalidated</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>Name length is validated</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>Requester clicks on the add new task button. </li>
+<li>System brings them to a page where requester can input the name of their task, description, and select the task status to be: requested. </li>
+<li>Requester enters name of the task.</li>
+<li>Requester enters other mandatory field data.</li>
+<li>Requester saves the task</li>
+<li>The system validates the name length, one of two things happen:</li>
+<li>Option 1: <br />the name provided is less than or equal to 30 characters <br /> the task is saved</li>
+<li>Option 2: <br />the name is longer than 30 characters <br /> the systems displays an error message</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>If no name is entered, an error message appears<br />
+If the name is longer than 30 characters, an error message appears<br />
+The error message must continue to appear each time the save button is pushed so long as the name field does not meet the requirements<br />
+The error message must be able to recognize when more than 1 field has an error<br />
+The error message will help the user properly fill out the task information</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 01.01.02 <br />
+As a task requester, I want the maximum length of the task title to be at least 30 characters.
+</td>
+</tr>
+</table>
+
+### UC 01.01.03
+
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Set task comment length</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task Requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>To check the length of a comment and make sure it's less than or equal to 300 characters.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Task requester saves a task with a comment</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>Comment length is unvalidated</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>Comment length is validated</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>Requester clicks on the add new task button. </li>
+<li>System brings them to a page where requester can input the name of their task, description, and select the task status to be: requested. </li>
+<li>Requester enters comment of the task.</li>
+<li>Requester enters other mandatory field data.</li>
+<li>Requester saves the task</li>
+<li>The system validates the comment length, one of two things happen:</li>
+<li>Option 1: <br />the comment provided is less than or equal to 300 characters <br /> the task is saved</li>
+<li>Option 2: <br />the comment is longer than 300 characters <br /> the systems displays an error message</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>If no comment is entered, an error message appears<br />
+If the comment is longer than 300 characters, an error message appears<br />
+The error message must continue to appear each time the save button is pushed so long as the comment field does not meet the requirements <br />
+The error message must be able to recognize when more than 1 field has an error<br />
+The error message will help the user properly fill out the task information</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 01.01.03 <br />
+As a task requester, I want the maximum length of the task description to be at least 300 characters.
+</td>
+</tr>
+</table>
+
 ### UC 01.02.01
 <table>
 <tr>
@@ -1292,7 +1416,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>User tries to upload massive photograph.</li>
+<td><ol><li>TUser tries to upload massive photograph.</li>
 <li>System rejects it because it’s too big.</li>
 <li>Sys admin sets this restriction in code.</li>
 </ol>
