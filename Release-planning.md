@@ -1,14 +1,20 @@
 # Internal Schedule
 
+***
+
 **February 5, 2018 - February 9, 2018**
 1. Start creation of internal schedule 
 2. Half of use cases 
 3. Start UI diagram
 
+***
+
 **February 11, 2018 - February 17, 2018** _(Project Part 2 due Friday February 16, 2018)_
 1. All of the use cases 
 2. Finish UI Diagram
 3. Finish release planning
+
+***
 
 **February 18,2018 - February 23, 2018** _(Reading Week)_
 1. UML diagram 
@@ -25,9 +31,13 @@
 12. UC 03.03.01
 13. Peer review forms
 
+***
+
 **February 25, 2018 - March 3, 2018** _(Project Part 3 due Monday February 26, 2018)_
 1. UC 04.01.01
 2. UC 04.02.01
+
+***
 
 **March 4, 2018 - March 10, 2018** 
 1. UC 05.01.01
@@ -38,6 +48,8 @@
 6. UC 05.06.01
 7. UC 05.07.01
 
+***
+
 **March 11, 2018 - March 17, 2018**
 1. Fix any remaining bugs
 2. Catch up with code needed
@@ -46,17 +58,23 @@
 5. update UML diagram
 6. update info sources
 
+***
+
 **March 18, 2018 - March 24, 2018** _(Project Part 4 due Monday March 19, 2018)_
 1. UC 06.01.01
 2. UC 06.02.01
 3. UC 07.01.01
 4. UC 07.02.01
 
+***
+
 **March 25, 2018 - March 31, 2018**
 1. UC 08.01.01
 2. UC 09.01.01
 3. UC 09.02.01
 4. UC 09.03.01
+
+***
 
 **April 1, 2018 - April 7, 2018**
 1. UC 10.01.01
@@ -67,6 +85,8 @@
 6. Test Cases
 7. Update UML and sources
 
+***
+
 **April 8, 2018 - April 10, 2018** _(Project Part 5 due Monday April 9, 2018)_
 1. Practise demo
 2. Fix any bugs from last week
@@ -75,6 +95,8 @@
 5. Live Demo _(April 10, 2018)_
 
 # External Schedule
+
+***
 
 ## Project Part 2
 * Requirements Specification: Describe, using detailed textual use cases, the tasks for using the application. Number the use cases.
@@ -85,6 +107,8 @@ Plan the major use cases and user stories that need to be done for project part 
 * Glossary and Information Sources:
 Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products. Enter this information in your team wiki. Please clearly state the open source license for your project.
 
+***
+
 ## Project Part 3
 * Addressing Feedback:
 Address any TA feedback on the previous project part.
@@ -94,6 +118,8 @@ Document your initial object-oriented analysis and design using a UML class diag
 
 * Unit Testing:
 Write runnable unit tests for your model classes. Code is required, and signatures of methods in the model classes must be present, but the full implementation of the model classes need not be complete.
+
+***
 
 ## Project Part 4
 * Addressing Feedback:
@@ -118,6 +144,8 @@ Plan the major use cases and user stories that need to be done for project part 
 
 * Reuse Statement:
 Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki.
+
+***
 
 ## Project part 5
 
