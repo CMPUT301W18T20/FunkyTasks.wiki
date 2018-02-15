@@ -15,7 +15,21 @@ Added on eClass Feb 14:
 - UC 1.01.02 
 - UC 1.01.03
 
-## Task Basics
+# Table of Contents
+
+  * [Task Basics](#task-basics)
+  - 
+  * [Task Details](#task-details)
+  * [User Profile](#user-profile)
+  * [Searching] (#searching)
+  * [Task Bidding] (#task-bidding)
+  * [Task Assigned] (#task-assigned)
+  * [Task Done] (#task-done)
+  * [Offline Behaviour] (#offline-behaviour)
+  * [Photographs] (#photographs)
+  * [Geolocation and Maps] (#geolocation-and-maps)
+
+## Task Basics <a id="task-basics"></a>
 ### UC 01.01.01
 <table>
 <tr>
@@ -383,7 +397,7 @@ As a task requester, I want to delete a task of mine.</td>
 </tr>
 </table>
 
-## Task Details
+## Task Details <a id="task-details"></a>
 ### UC 02.01.01
 <table>
 <tr>
@@ -485,7 +499,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 </table>
 
-## User Profile
+## User Profile <a id="user-profile"></a>
 ### UC 03.01.01
 <table>
 <tr>
@@ -535,7 +549,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 </table>
 
-## Searching
+## Searching <a id="searching"></a>
 ### UC 4.01.01
 <table>
 <tr>
@@ -645,8 +659,8 @@ As a task provider, I want search results to show each task with its task reques
 </tr>
 </table>
 
-## Task Bidding
-### UC 5.01.01
+## Task Bidding <a id="task-bidding"></a>
+### UC 5.01.01 
 <table>
 <tr>
 <th>Item</th>
@@ -999,7 +1013,7 @@ As a task requester, I want to decline a bid on one of my tasks.</td>
 </tr>
 </table>
 
-## Task Assigned
+## Task Assigned <a id="task-assigned"></a>
 ### UC 6.01.01
 <table>
 <tr>
@@ -1111,7 +1125,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 </tr>
 </table>
 
-## Task Done
+## Task Done <a id="task-done"></a>
 ### UC 7.01.01
 <table>
 <tr>
@@ -1223,7 +1237,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 </table>
 
-## Offline Behaviour
+## Offline Behaviour <a id="offline-behaviour"></a>
 ### UC 8.01.01
 <table>
 <tr>
@@ -1285,7 +1299,7 @@ As a task requester, I want to edit the details for any one of my tasks
 </tr>
 </table>
 
-## Photographs
+## Photographs <a id="photographs"></a>
 ### UC 9.01.01
 <table>
 <tr>
@@ -1441,7 +1455,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.</td>
 </tr>
 </table>
 
-## Geolocation and Maps
+## Geolocation and Maps <a id="geolocation-and-maps"></a>
 ### UC 10.01.01
 <table>
 <tr>
