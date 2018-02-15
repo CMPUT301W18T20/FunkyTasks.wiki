@@ -1279,6 +1279,8 @@ As a task requester, I want to add or edit tasks while off the network, and have
 
 US 01.01.01 <br />
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+US 01.03.01 <br />
+As a task requester, I want to edit the details for any one of my tasks
 </td>
 </tr>
 </table>
