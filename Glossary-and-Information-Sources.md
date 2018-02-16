@@ -14,8 +14,16 @@
 <dd>A paragraph that describes the task's contents and outline. The maximum length of the Task Description is 300 characters</dd>
 <dt>Task Status</dt>
 <dd>The state that the task is currently in. It can be in states: requested, bidded, assigned, or done.</dd>
+<dt>Done</dt>
+<dd>The task itself has been completed by the provider</dd>
+<dt>Assigned</dt>
+<dd>The requested task has been given off to a provider for them to complete</dd>
+<dt>Bidded</dt>
+<dd>Bidded means at least one provider bidded on the task.</dd>
+<dt>Requested</dt>
+<dd>Asking another user to complete their task</dd>
 <dt>Bid</dt>
-<dd>User's offer in $ to a task they want to provide.</dd>
+<dd>User's offer in dollars to a task they want to provide.</dd>
 <dt>Funkiness</dt>
 <dd>User's overall ability to deliver on any given task</dd>
 </dl>
