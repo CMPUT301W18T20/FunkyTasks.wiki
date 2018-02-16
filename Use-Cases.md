@@ -605,7 +605,7 @@ As a task requester or provider, I want to view all the details for a given task
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td>User inputs less than 8 characters for their username. System them prompts user to change their username to be 8 or more characters long</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -657,7 +657,7 @@ As a user, I want a profile with a unique username and my contact information.
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>User inputs less than 8 characters for their username. System them prompts user to change their username to be 8 or more characters long</td>
+<td>N/A</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
