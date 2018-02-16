@@ -1,1 +1,1 @@
-[[https://github.com/CMPUT301W18T20/FunkyTasks/doc/UI_FunkyTasks.png]]
+[[FunkyTasks/doc/UI_FunkyTasks.png]]
