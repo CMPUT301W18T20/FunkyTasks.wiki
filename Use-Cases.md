@@ -1521,11 +1521,6 @@ As a task requester, I want to edit the details for any one of my tasks
 <td>US 09.01.01<br />
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
-US 01.01.01 <br /> 
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
-
-US 01.03.01 <br />
-As a task requester, I want to edit the details for any one of my tasks.
 </td>
 </tr>
 </table>
@@ -1579,12 +1574,6 @@ As a task requester, I want to edit the details for any one of my tasks.
 <td>Related User Stories</td>
 <td>US 09.02.01<br />
 As a task requester or provider, I want to view any attached photograph for a task.
-
-US 05.02.01<br />
-As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
-
-US 02.01.01 <br />
-As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 </td>
 </tr>
 </table>
@@ -1791,6 +1780,9 @@ As a task requester or provider, I want to view any geo location for a task, on 
 <td>Related User Stories</td>
 <td>US 10.03.01 <br />
 As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bid, that are within 5 km of my current location.
+
+US 10.02.01 <br />
+As a task requester or provider, I want to view any geo location for a task, on a map.
 </td>
 </tr>
 </table>
