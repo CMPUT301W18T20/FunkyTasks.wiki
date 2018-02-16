@@ -657,7 +657,7 @@ As a user, I want a profile with a unique username and my contact information.
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td>User inputs less than 8 characters for their username. System them prompts user to change their username to be 8 or more characters long</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
