@@ -98,10 +98,10 @@
 <td>US 01.01.01 <br />
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
-US 01.01.02 
+US 01.01.02 <br />
 As a task requester, I want the maximum length of the task title to be at least 30 characters.
 
-US 01.01.03 
+US 01.01.03 <br />
 As a task requester, I want the maximum length of the task description to be at least 300 characters.
 
 US 08.01.01 <br />
@@ -109,6 +109,10 @@ As a task requester, I want to add or edit tasks while off the network, and have
 
 US 09.01.01 <br />
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
+
+US 09.03.01 <br />
+As a sys admin, I want each photograph to be under 65536 bytes in size.
+
 </td>
 </tr>
 </table>
@@ -497,7 +501,13 @@ As a task requester, I want to delete a task of mine.</td>
 <tr>
 <td>Related User Stories</td>
 <td>US 02.01.01 <br />
-As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).</td>
+As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
+
+US 02.02.01 <br />
+As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
+
+Bidded means at least one provider bidded on the task.
+</td>
 </tr>
 </table>
 
@@ -545,7 +555,10 @@ As a task requester or provider, I want to view all the details for a given task
 <tr>
 <td>Related User Stories</td>
 <td>US 02.02.01 <br />
-As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.</td>
+As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
+US 02.01.01 <br />
+As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
+</td>
 </tr>
 </table>
 
@@ -1450,6 +1463,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 
 US 01.01.01 <br />
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+
 US 01.03.01 <br />
 As a task requester, I want to edit the details for any one of my tasks
 </td>
@@ -1506,8 +1520,10 @@ As a task requester, I want to edit the details for any one of my tasks
 <td>Related User Stories</td>
 <td>US 09.01.01<br />
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
+
 US 01.01.01 <br /> 
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+
 US 01.03.01 <br />
 As a task requester, I want to edit the details for any one of my tasks.
 </td>
