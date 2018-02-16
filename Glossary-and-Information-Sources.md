@@ -22,6 +22,8 @@
 <dd>Bidded means at least one provider bidded on the task.</dd>
 <dt>Requested</dt>
 <dd>Asking another user to complete their task</dd>
+<dt>Declined</dt>
+<dd>Task requester does not accept the provider's bid on their task</dd>
 <dt>Bid</dt>
 <dd>User's offer in dollars to a task they want to provide.</dd>
 <dt>Funkiness</dt>
