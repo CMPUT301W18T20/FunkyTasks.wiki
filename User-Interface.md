@@ -1,1 +1,1 @@
-[[FunkyTasks/doc/UI_FunkyTasks.png]]
+[[blob/master/FunkyTasks/doc/UI_FunkyTasks.png]]
