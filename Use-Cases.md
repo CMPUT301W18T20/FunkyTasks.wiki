@@ -506,7 +506,6 @@ As a task requester or provider, I want to view all the details for a given task
 US 02.02.01 <br />
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
 
-Bidded means at least one provider bidded on the task.
 </td>
 </tr>
 </table>
@@ -556,6 +555,7 @@ Bidded means at least one provider bidded on the task.
 <td>Related User Stories</td>
 <td>US 02.02.01 <br />
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
+
 US 02.01.01 <br />
 As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 </td>
@@ -1578,7 +1578,14 @@ As a task requester, I want to edit the details for any one of my tasks.
 <tr>
 <td>Related User Stories</td>
 <td>US 09.02.01<br />
-As a task requester or provider, I want to view any attached photograph for a task.</td>
+As a task requester or provider, I want to view any attached photograph for a task.
+
+US 05.02.01<br />
+As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
+
+US 02.01.01 <br />
+As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
+</td>
 </tr>
 </table>
 
