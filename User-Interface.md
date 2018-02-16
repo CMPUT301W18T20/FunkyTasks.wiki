@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/1YIpyAyviXwMm2tRLk7zqfwPsGUI-H_6T/view)
+[[https://github.com/CMPUT301W18T20/FunkyTasks/doc/UI_FunkyTasks.png]]
