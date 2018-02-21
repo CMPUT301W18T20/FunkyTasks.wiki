@@ -7,6 +7,7 @@
 2. Half of use cases 
 3. Start UI diagram
 
+DONE
 ***
 
 **February 11, 2018 - February 17, 2018** _(Project Part 2 due Friday February 16, 2018)_
@@ -14,6 +15,7 @@
 2. Finish UI Diagram
 3. Finish release planning
 
+DONE
 ***
 
 **February 18, 2018 - February 23, 2018** _(Reading Week)_
