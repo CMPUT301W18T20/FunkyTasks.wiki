@@ -23,12 +23,12 @@ DONE
 2. Unit tests 
 3. Clean up user interface 
 4. UC 01.01.01 
-5. UC 01.02.01 
+5. UC 01.02.01 "DONE" (need to do elastic search for this)
 6. UC 01.03.01 
 7. UC 01.04.01
 8. UC 02.01.01
 9. UC 02.02.01
-10. UC 03.01.01
+10. UC 03.01.01 DONE
 11. UC 03.02.01
 12. UC 03.03.01
 13. Peer review forms
@@ -37,8 +37,14 @@ DONE
 
 **February 25, 2018 - March 3, 2018** _(Project Part 3 due Monday February 26, 2018)_
 1. Polish the first 3 use cases
-     - Elastic Search for first 3 use cases  (Monica)
-     - U.I , Listviews (Atty)
+- Elastic Search for UC 01.01.01, US 01.02.01 (Monica)
+- U.I , Implement US 02.02.01 (Atty)
+- Implement US 02.01.01 (Jimi)
+- Implement US 03.02.01 (Jo)
+
+- Implement US 01.03.01 (can only do once US 1.2.1 is done)
+- Implement US 03.03.01 later
+- Implement US 01.04.01 later
 
 2. UC 04.01.01 (Ivy)
 3. UC 04.02.01 (Ivy)
