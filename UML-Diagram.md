@@ -1,3 +1,5 @@
+_Note: The following diagrams are subject to evolve._
+
 ## Models
 ![](https://github.com/CMPUT301W18T20/FunkyTasks/blob/master/doc/UML/Models.png)
 ## Activities
