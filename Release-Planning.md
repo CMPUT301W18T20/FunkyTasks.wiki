@@ -23,12 +23,12 @@ DONE
 2. Unit tests 
 3. Clean up user interface 
 4. UC 01.01.01 
-5. UC 01.02.01 "DONE" (need to do elastic search for this)
+5. UC 01.02.01 
 6. UC 01.03.01 
 7. UC 01.04.01
 8. UC 02.01.01
 9. UC 02.02.01
-10. UC 03.01.01 DONE
+10. UC 03.01.01 
 11. UC 03.02.01
 12. UC 03.03.01
 13. Peer review forms
@@ -54,6 +54,8 @@ DONE
 ***
 
 **March 4, 2018 - March 10, 2018** 
+Refine use cases 1-4 and test them first before doing the rest of 5.
+
 1. UC 05.01.01
 2. UC 05.02.01
 3. UC 05.03.01
@@ -66,7 +68,7 @@ DONE
 
 **March 11, 2018 - March 17, 2018**
 1. Fix any remaining bugs
-2. Catch up with code needed
+2. Finish use cases 5
 3. Code documentation
 4. Test cases
 5. Update UML diagram
