@@ -37,32 +37,32 @@ DONE
 ***
 
 **February 25, 2018 - March 3, 2018** _(Project Part 3 due Monday February 26, 2018)_
+
 1. Polish the first 3 use cases
-- Elastic Search for UC 01.01.01, US 01.02.01 (Monica)
-- U.I , Implement US 02.02.01 (Atty)
-- Implement US 02.01.01 (Jimi)
-- Implement US 03.02.01 (Jo)
+- Elastic Search for UC 01.01.01, US 01.02.01 
+- U.I , Implement US 02.02.01 
+- Implement US 02.01.01
+- Implement US 03.02.01 
 
 - Implement US 01.03.01 (can only do once US 1.2.1 is done)
 - Implement US 03.03.01 later
 - Implement US 01.04.01 later
 
-2. UC 04.01.01 (Ivy)
-3. UC 04.02.01 (Ivy)
-
 
 ***
 
 **March 4, 2018 - March 10, 2018** 
-Refine use cases 1-4 and test them first before doing the rest of 5.
 
-1. UC 05.01.01
-2. UC 05.02.01
-3. UC 05.03.01
-4. UC 05.04.01
-5. UC 05.05.01
-6. UC 05.06.01
-7. UC 05.07.01
+Refine use cases 1-4 and test them first before doing the rest of 5.
+1. UC 04.01.01 
+2. UC 04.02.01 
+3. UC 05.01.01
+4. UC 05.02.01
+5. UC 05.03.01
+6. UC 05.04.01
+7. UC 05.05.01
+8. UC 05.06.01
+9. UC 05.07.01
 
 ***
 
