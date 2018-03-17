@@ -34,6 +34,7 @@ DONE
 13. Peer review forms
 14. Address TA feedback
 
+DONE
 ***
 
 **February 25, 2018 - March 3, 2018** _(Project Part 3 due Monday February 26, 2018)_
@@ -44,11 +45,11 @@ DONE
 - Implement US 02.01.01
 - Implement US 03.02.01 
 
-- Implement US 01.03.01 (can only do once US 1.2.1 is done)
-- Implement US 03.03.01 later
-- Implement US 01.04.01 later
+- Implement US 01.03.01 
+- Implement US 03.03.01 
+- Implement US 01.04.01 
 
-
+Done
 ***
 
 **March 4, 2018 - March 10, 2018** 
@@ -64,6 +65,7 @@ Refine use cases 1-4 and test them first before doing the rest of 5.
 8. UC 05.06.01
 9. UC 05.07.01
 
+DONE
 ***
 
 **March 11, 2018 - March 17, 2018**
