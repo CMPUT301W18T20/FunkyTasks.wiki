@@ -1,3 +1,4 @@
+## JestDroid License
 JestDroid is used under the Apache 2 Licence:
 
 Copyright 2013 www.searchly.com
@@ -8,5 +9,28 @@ http://www.apache.org/licenses/LICENSE-2.0
 
 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
 
-Back Button </br>
+***
+
+## Citation Links for Code references
+Elastic Search Get and Post request template code from Elastic search 301 lab.
+
+Back Button <br/>
 https://stackoverflow.com/questions/5312334/how-to-handle-back-button-in-activity
+
+Tabbed Activity <br/>
+http://www.truiton.com/2015/06/android-tabs-example-fragments-viewpager/
+
+Email Validation <br/>
+https://stackoverflow.com/questions/12947620/email-address-validation-in-android-on-edittext
+
+Elastic Search Size field <br/>
+https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-from-size.html
+
+Elastic Search Phrase Matching Search <br/>
+https://www.elastic.co/guide/en/elasticsearch/guide/current/phrase-matching.html
+
+Elastic Search Query String <br/>
+http://okfnlabs.org/blog/2013/07/01/elasticsearch-query-tutorial.html#basic-queries-using-only-the-query-string
+
+Elastic Search Term Search <br/>
+https://www.elastic.co/guide/en/elasticsearch/reference/2.3/query-dsl-term-query.html
