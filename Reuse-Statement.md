@@ -34,3 +34,9 @@ http://okfnlabs.org/blog/2013/07/01/elasticsearch-query-tutorial.html#basic-quer
 
 Elastic Search Term Search <br/>
 https://www.elastic.co/guide/en/elasticsearch/reference/2.3/query-dsl-term-query.html
+
+Robotium Click On Menu Item<br/>
+https://stackoverflow.com/questions/20611103/robotium-testing-on-options-menu-item-click
+
+Robotium Solo<br/>
+https://github.com/RobotiumTech/robotium/blob/master/robotium-solo/src/main/java/com/robotium/solo/Solo.java
