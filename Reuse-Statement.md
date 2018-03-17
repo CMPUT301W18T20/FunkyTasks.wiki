@@ -43,3 +43,6 @@ https://github.com/RobotiumTech/robotium/blob/master/robotium-solo/src/main/java
 
 Notifications Icon<br />
 https://www.iconfinder.com/icons/2795285/alarm_alert_bell_notification_icon#size=128
+
+Notifications Pop-up<br />
+https://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
