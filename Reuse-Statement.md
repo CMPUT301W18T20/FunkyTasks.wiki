@@ -40,3 +40,6 @@ https://stackoverflow.com/questions/20611103/robotium-testing-on-options-menu-it
 
 Robotium Solo<br/>
 https://github.com/RobotiumTech/robotium/blob/master/robotium-solo/src/main/java/com/robotium/solo/Solo.java
+
+Notifications Icon<br />
+https://www.iconfinder.com/icons/2795285/alarm_alert_bell_notification_icon#size=128
