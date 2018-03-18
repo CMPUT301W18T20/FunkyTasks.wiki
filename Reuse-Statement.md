@@ -46,3 +46,6 @@ https://www.iconfinder.com/icons/2795285/alarm_alert_bell_notification_icon#size
 
 Notifications Pop-up<br />
 https://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
+
+Adding items to a pop-up window<br />
+https://stackoverflow.com/questions/13784088/setting-popupmenu-menu-items-programmatically
