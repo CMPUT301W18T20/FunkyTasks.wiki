@@ -49,3 +49,6 @@ https://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
 
 Adding items to a pop-up window<br />
 https://stackoverflow.com/questions/13784088/setting-popupmenu-menu-items-programmatically
+
+Robotium OnClick methods<br/>
+https://shantonusarker.blogspot.ca/2013/05/how-to-click-item-in-robotium.html
