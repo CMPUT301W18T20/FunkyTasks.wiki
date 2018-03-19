@@ -29,6 +29,9 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-f
 Elastic Search Phrase Matching Search <br/>
 https://www.elastic.co/guide/en/elasticsearch/guide/current/phrase-matching.html
 
+Elastic Search Specified Keywords Matching Search <br/>
+https://marcobonzanini.com/2015/02/09/phrase-match-and-proximity-search-in-elasticsearch/
+
 Elastic Search Query String <br/>
 http://okfnlabs.org/blog/2013/07/01/elasticsearch-query-tutorial.html#basic-queries-using-only-the-query-string
 
@@ -49,6 +52,9 @@ https://stackoverflow.com/questions/21329132/android-custom-dropdown-popup-menu
 
 Adding items to a pop-up window<br />
 https://stackoverflow.com/questions/13784088/setting-popupmenu-menu-items-programmatically
+
+Dialog Fragments <br/>
+https://developer.android.com/guide/topics/ui/dialogs.html
 
 Robotium OnClick methods<br/>
 https://shantonusarker.blogspot.ca/2013/05/how-to-click-item-in-robotium.html
