@@ -58,3 +58,6 @@ https://developer.android.com/guide/topics/ui/dialogs.html
 
 Robotium OnClick methods<br/>
 https://shantonusarker.blogspot.ca/2013/05/how-to-click-item-in-robotium.html
+
+Threading<br/>
+https://developer.android.com/guide/components/processes-and-threads.html
