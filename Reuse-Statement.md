@@ -61,3 +61,6 @@ https://shantonusarker.blogspot.ca/2013/05/how-to-click-item-in-robotium.html
 
 Threading<br/>
 https://developer.android.com/guide/components/processes-and-threads.html
+
+PagerAdapter<br/>
+https://www.thecrazyprogrammer.com/2016/12/android-image-slider-using-viewpager-example.html
