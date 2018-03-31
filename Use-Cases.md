@@ -90,8 +90,9 @@
 <tr>
 <td>Exceptions</td>
 <td> <li> If the user inputs more than 30 characters for title: See UC 01.01.02 </li>
-<li>If the user inputs more than 300 characters for the description: See UC 01.01.03</li></td>
-<li> If there are any missing fields, system prompts user to type them in </li>
+<li>If the user inputs more than 300 characters for the description: See UC 01.01.03</li>
+<li> If there are any missing fields, system prompts user to type them in based on which field was not entered </li>
+</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
