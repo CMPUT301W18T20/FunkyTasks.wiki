@@ -1487,15 +1487,15 @@ As a task requester, I want to edit the details for any one of my tasks
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task requesters can optionally attach one or more photographs as further viewable details to a task of mine.</td>
+<td>Task requester can optionally attach one or more photographs as further viewable details to their task.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The task requester clicks on the (+) icon, chooses photographs and clicks on the UPLOAD button.</td>
+<td>The task requester clicks on the camera icon in the Create Task screen.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The task requester wants to optionally attach one or more photographs as further viewable details to a task of mine.</td>
+<td>The task requester wants to optionally attach one or more photographs as further viewable details to their task..</td>
 </tr>
 <tr>
 <td>Postcondition</td>
@@ -1503,17 +1503,18 @@ As a task requester, I want to edit the details for any one of my tasks
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li> The task requester clicks on the (+) icon.</li>
-<li>The application gets access to the photos on the phone.</li>
-<li>The task requester selects one or more photographs.</li>
-<li>He/she clicks on the DONE button.</li>
-<li> He/she clicks on the UPLOAD button.</li>
+<td><ol><li> The task requester logs in with their username</li>
+<li>Clicks on the create task button./li>
+<li>Clicks on the camera icon on the top bar of the screen.</li>
+<li>The application goes to the camera app</li>
+<li>The task requester takes one or more photos.</li>
+<li>He/she clicks on the Add task button after filling in the task details.</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>If the task requester has not allowed the application to have access to the photos and clicks on the (+) icon:<ol><li>An error message will pop up: “FunkyTasks does not have access to your photos. To enable access, go on settings.”</li>
+<td>If the task requester has not allowed the application to have access to the camera and clicks on the (+) icon:<ol><li>An error message will pop up: “FunkyTasks does not have access to the camera. To enable access, go on settings.”</li>
 <li>He/she will not be able to upload photos until access is enabled.</li></ol></td>
 </tr>
 <tr>
@@ -1545,7 +1546,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The user clicks on the image view.</td>
+<td>The user clicks on the gallery icon in either the task details for the requester or provider screen.</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -1557,18 +1558,20 @@ As a task requester, I want to optionally attach one or more photographs as furt
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>The user clicks on the task.</li>
+<td><ol><li>The user clicks on the task in their dashboard view.</li>
+<li>The user clicks on the galley icon in the top bar of the task details screen.</li>
 <li>If there is any attached photograph: <ol>
-<li>The user clicks on the image and the image expands to a full screen size.</li>
+<li>The user can now view the found photograph.</li>
 <li>If there is more than one photograph, the user can swipe left to view the rest of the photos.</li>
-<li>Swipe up to go back to the task details display.</li>
+<li>Can click the back button to go back to task details screen.</li>
 </ol></li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td><li>If there are no photos available:</li>
+<li>The system will notify the user that there are no photos.</li></td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -1598,29 +1601,27 @@ As a task requester or provider, I want to view any attached photograph for a ta
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Embed photographs by the user for their tasks.</td>
+<td>When the user clicks on add or edit task completed button.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The photographs do not have a fixed size and the user can upload a gif.</td>
+<td>The photographs do not have a fixed size.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The limit for postable photographs becomes 56536 bytes.</td>
+<td>The limit for postable photographs becomes 65536 bytes.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>TUser tries to upload massive photograph.</li>
-<li>System rejects it because it’s too big.</li>
+<td><ol><li>User tries to click the finish add/edit task button after attaching a photograph.</li>
+<li>System notifies user that photo size it’s too big.</li>
 <li>Sys admin sets this restriction in code.</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td><ol><li>There is no photo.</li>
-<li>There is no user.</li>
-<li>There is no sys admin.</li></ol></td>
+<td>N/A</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -1787,6 +1788,8 @@ As a task requester or provider, I want to view any geo location for a task, on 
 </tr>
 </table>
 
+
+### ADD WOW FACTOR USE CASE HERE ###
 ## WOW factor proposal</a> 
 
 Ratings system for each user that depicts their overall 
