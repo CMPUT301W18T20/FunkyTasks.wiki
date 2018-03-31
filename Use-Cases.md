@@ -455,35 +455,36 @@ As a task requester, I want to delete a task of mine.</td>
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task requesters and providers can view the details of any task.</td>
+<td>Task requesters and providers can view the details of a task.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>When a task is pressed from the overall list of tasks, it opens in a new screen with the app details.</td>
+<td>When a task is pressed from the overall list of tasks either in the "Your Posts" or "To Solve" tabs, it opens in a new screen with the task details.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>TRequester or provider wants to see the details of a task.</td>
+<td>Requester or provider wants to see the details of a task.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The selected tasks’ details are presented in a new screen.</td>
+<td>The selected task details are presented in a new screen.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>A user selects a task.</li>
+<td><ol><li>A user selects a task from either the "Your Posts" or "To Solve" tabs in the Dashboard screen.</li>
 <li>The tasks details are opened in a new screen. These details include:
 <ol><li>title</li>
 <li>description</li>
 <li>status</li>
 <li>lowest bid (if any)</li>
+<li>And other possible options like updating bid, contact info of the other user etc. depending if it was a provider or requester task</li>
 </ol></li> 
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A -- A user can not select a task that does not exist.</td>
+<td>N/A -- A user can not select a task that are not associated with themselves.</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -517,7 +518,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Passive trigger: when status of item changes, it updates in the details view screen.</td>
+<td>When either the dashboard,search, or task details screen, task(s) will be displayed with their status</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -529,8 +530,8 @@ As a task requester or provider, I want a task to have a status to be one of: re
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>From the “view details” screen, the user can scroll or shift their focus to the “status” display field.</li>
-<li>This field updates as the status of the task changes.</li>
+<td><ol><li>From the dashboard or search screen, the user can shift their focus to the “status” display field found there.</li>
+<li>If a task has been clicked on to view its details, they can see the status of their task they have put out or have been associated with through another user's task.</li>
 </ol>
 </td>
 </tr>
@@ -570,7 +571,7 @@ As a task requester or provider, I want to view all the details for a given task
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The user clicks on the SIGNUP button and fills out the details.</td>
+<td>The user clicks on the "Don't have an account" button in the login screen and fills out the details.</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -584,20 +585,29 @@ As a task requester or provider, I want to view all the details for a given task
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>The user clicks on the SIGNUP button.</li>
-<li>He/she fills out contact information.</li>
-<li>He/she clicks on the DONE button.</li>
+<li>The user clicks on the  "Don't have an account" button in the login screen.</li>
+<li>He/she fills out their contact information.</li>
+<li>He/she clicks on the Sign Up button.</li>
 </ol
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>User inputs less than 8 characters for their username. System them prompts user to change their username to be 8 or more characters long</td>
+<td>User inputs less than 8 characters for their username. System them prompts user to change their username to be 8 or more characters long
+<li>If the user is missing either one,some, or all of the username, email, or phone number field, the system will prompt them to enter them.</li>
+<li>If the user has an incorrect email format, the system would try to validate it and fail, then prompt user to enter them correctly.</li>
+</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
 <td>US 03.01.01 <br />
 As a user, I want a profile with a unique username and my contact information.
+
+US 03.01.02<br />
+As a user, I want the maximum length of a username to be at least 8 characters.
+
+US 03.01.03<br />
+As a user, I want the contact information to include an email address and a phone number.
 </td>
 </tr>
 </table>
@@ -622,7 +632,7 @@ As a user, I want a profile with a unique username and my contact information.
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The user clicks on the EDIT button, edits the details.</td>
+<td>The user clicks on the person profile head icon in the main screen, and edits their details.</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -636,20 +646,24 @@ As a user, I want a profile with a unique username and my contact information.
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>The user clicks on the EDIT button.</li>
-<li>He/she edits the details.</li>
-<li>He/she clicks on the UPDATE button.</li>
+<li>The user clicks on the  person profile head icon in the main screen button.</li>
+<li>He/she edits the details that includes the phone number and email.</li>
+<li>He/she clicks on the update profile button.</li>
 </ol
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td><li>If the user is missing either one,all of the email, or phone number fields, the system will prompt them to enter them.</li>
+<li>If the user has an incorrect email format, the system would try to validate it and fail, then prompt user to enter them correctly.</li></td>
 </tr>
 <tr>
 <td>Related User Stories</td>
 <td>US 03.02.01 <br />
 As a user, I want to edit the contact information in my profile.
+
+US 03.01.03<br />
+As a user, I want the contact information to include an email address and a phone number.
 </td>
 </tr>
 </table>
