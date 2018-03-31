@@ -64,3 +64,18 @@ https://developer.android.com/guide/components/processes-and-threads.html
 
 PagerAdapter<br/>
 https://www.thecrazyprogrammer.com/2016/12/android-image-slider-using-viewpager-example.html
+
+String to Bitmap <br/>
+https://stackoverflow.com/questions/4837110/how-to-convert-a-base64-string-into-a-bitmap-image-to-show-it-in-a-imageview
+
+Bitmap to String <br/>
+https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa
+
+Bitmap Memory <br/>
+https://stackoverflow.com/questions/477572/strange-out-of-memory-issue-while-loading-an-image-to-a-bitmap-object/823966#823966
+
+Bitmap Byte Size <br/>
+https://stackoverflow.com/questions/2407565/bitmap-byte-size-after-decoding
+
+Camera Intent <br/>
+https://developer.android.com/training/camera/photobasics.html
