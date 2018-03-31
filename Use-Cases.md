@@ -1514,7 +1514,7 @@ As a task requester, I want to edit the details for any one of my tasks
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>If the task requester has not allowed the application to have access to the camera and clicks on the (+) icon:<ol><li>An error message will pop up: “FunkyTasks does not have access to the camera. To enable access, go on settings.”</li>
+<td>If the task requester has not allowed the application to have access to the camera and clicks on the camera icon:<ol><li>An error message will pop up: “FunkyTasks does not have access to the camera. To enable access, go on settings.”</li>
 <li>He/she will not be able to upload photos until access is enabled.</li></ol></td>
 </tr>
 <tr>
