@@ -679,7 +679,8 @@ As a user, I want the contact information to include an email address and a phon
 <td>Retrieve Contact Information</td>
 </tr>
 <tr>
-<td>Actors</td>
+<td>Actors
+</td>
 <td>User</td>
 </tr>
 <tr>
@@ -688,7 +689,7 @@ As a user, I want the contact information to include an email address and a phon
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The user clicks on the username.</td>
+<td>The user clicks on task details screen.</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -702,14 +703,14 @@ As a user, I want the contact information to include an email address and a phon
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>The user clicks on the username.</li>
-<li>A pop-up dialogue box is displayed on the screen with the username's contact information.</li>
+<li>The user clicks on the task details screen for any task that they have not created themselves.</li>
+<li>The requester/provider's username with their contact info will be shown along with the task details itself.</li>
 </ol
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td>If a user clicks on their own created task whose status is "requested", no other contact info would be shown.</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -741,22 +742,20 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The task provider types a set of keywords in the SEARCH bar and clicks on the SEARCH button.</td>
+<td>The task provider types a set of keywords in the search bar and clicks on the search button.</td>
 </tr>
 <tr>
 <td>Precondition</td>
 <td>The task provider wants to view tasks whose description contains specified keywords.
-If the participant has not searched for any task after the application is refreshed, nothing but the SEARCH bar and the SEARCH button is displayed on the screen.
-Otherwise, some tasks in the list that were searched for beforehand are shown on the screen, with the SEARCH bar and SEARCH button.
 </td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>All tasks whose description contains the specified keywords are presented in a listview, each with status: requested or bid.</td>
+<td>All tasks whose description contains the specified keywords are presented in a listview, each with status: requested or bidded.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li> The task provider enters a set of keywords in the SEARCH bar.</li>
+<td><ol><li> The task provider enters a set of keywords in the SEARCH bar in the Solve task screen.</li>
 <li>He/she clicks on the SEARCH button.</li>
 <li> A list of the tasks with the specified keywords will be displayed on the screen, with each task’s status: requested or bid.</li>
 </ol>
@@ -764,7 +763,9 @@ Otherwise, some tasks in the list that were searched for beforehand are shown on
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>If the task provider clicks on the SEARCH button without typing a set of keywords in the SEARCH bar, an error message will pop up on the screen prompting the participant to enter a keyword / keywords.</td>
+<td>If the task provider clicks on the SEARCH button without typing a set of keywords in the SEARCH bar, an error message will pop up on the screen prompting the participant to enter a keyword / keywords.
+<li>If the participant has not searched for any task after the application is refreshed, nothing but the SEARCH bar and the SEARCH button is displayed on the screen.</li>
+</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -793,13 +794,11 @@ As a task provider, I want to specify a set of keywords, and search for all task
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The task provider types a set of keywords and clicks on the SEARCH button.</td>
+<td>The task provider types a set of keywords and clicks on the SEARCH button, then clicks on a task shown in the search results.</td>
 </tr>
 <tr>
 <td>Precondition</td>
 <td>The task provider wants search results to show each task with its task requester username, title, status, lowest bid so far (if any).
-If it is the participant’s first time searching for tasks after the application is refreshed, nothing but the SEARCH bar and the SEARCH button is displayed on the screen.
-Otherwise, some tasks in the list that were searched for beforehand are shown on the screen as well, with the SEARCH bar and SEARCH button.
 </td>
 </tr>
 <tr>
@@ -822,6 +821,7 @@ Otherwise, some tasks in the list that were searched for beforehand are shown on
 <tr>
 <td>Exceptions</td>
 <td>If the task provider clicks on the SEARCH button without typing a set of keywords in the SEARCH bar, an error message will pop up on the screen prompting the participant to enter a keyword / keywords.</td>
+<li>If the participant has not searched for any task after the application is refreshed, nothing but the SEARCH bar and the SEARCH button is displayed on the screen.</li>
 </tr>
 <tr>
 <td>Related User Stories</td>
