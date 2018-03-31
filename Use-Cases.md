@@ -64,7 +64,7 @@
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Requester clicks on the add button.</td>
+<td>Requester clicks on the create task button on the main menu screen.</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -78,13 +78,12 @@
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>Requester clicks on the add new task button. </li>
-<li>System brings them to a page where requester can input the title of their task, description, and select the task status to be: requested. </li>
+<li>Requester clicks on the create new task button. </li>
+<li>System brings them to a page where requester can input the title of their task, description, and have a default status of task: requested. </li>
 <li>Requester enters title of the task.</li>
 <li>Requester enters description of task.</li>
-<li>Requester selects status to be “requested”.</li>
 <li>Requester clicks the save button.</li>
-<li>System brings back requester to main screen of the requester.</li>
+<li>System brings back requester to main screen.</li>
 </ol
 </td>
 </tr>
@@ -92,6 +91,7 @@
 <td>Exceptions</td>
 <td> <li> If the user inputs more than 30 characters for title: See UC 01.01.02 </li>
 <li>If the user inputs more than 300 characters for the description: See UC 01.01.03</li></td>
+<li> If there are any missing fields, system prompts user to type them in </li>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -109,9 +109,6 @@ As a task requester, I want to add or edit tasks while off the network, and have
 
 US 09.01.01 <br />
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
-
-US 09.03.01 <br />
-As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 </td>
 </tr>
@@ -137,7 +134,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Task requester saves a task with a name</td>
+<td>Task requester saves their new task with a name</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -151,8 +148,8 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>Requester clicks on the add new task button. </li>
-<li>System brings them to a page where requester can input the name of their task, description, and select the task status to be: requested. </li>
+<li>Requester clicks on the create task button in the main menu. </li>
+<li>System brings them to a page where requester can input the name of their task, description, and have task status: requested. </li>
 <li>Requester enters name of the task.</li>
 <li>Requester enters other mandatory field data.</li>
 <li>Requester saves the task</li>
@@ -180,12 +177,6 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 
 US 01.03.01 <br />
 As a task requester, I want to edit the details for any one of my tasks.
-
-US 09.01.01 <br />
-As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine. 
-
-US 09.03.01 <br />
-As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 </td>
 </tr>
@@ -225,8 +216,8 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>Requester clicks on the add new task button. </li>
-<li>System brings them to a page where requester can input the name of their task, description, and select the task status to be: requested. </li>
+<li>Requester clicks on the create task button in the main menu screen. </li>
+<li>System brings them to a page where requester can input the name of their task, description, and have task status: "requested". </li>
 <li>Requester enters comment of the task.</li>
 <li>Requester enters other mandatory field data.</li>
 <li>Requester saves the task</li>
@@ -283,7 +274,7 @@ View a list of tasks.
 <tr>
 <td>Trigger</td>
 <td>
-Requester clicks their respective button on screen to view tasks.
+Requester clicks the task dashboard button on the main menu.
 </td>
 </tr>
 <tr>
@@ -300,8 +291,8 @@ Requester is brought to screen where they can see all their tasks.
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol> <li>Requester clicks their task button. </li>
-<li>System brings them to screen where they can see list of their tasks.</li>
+<td><ol> <li>Requester clicks the task dashboard button. </li>
+<li>System brings them to screen where they can see list of their tasks on the "My Tasks" tab.</li>
 <li>Requester can see the task title.</li>
 <li>Requester can see the status of the task.</li>
 </ol>
@@ -349,7 +340,7 @@ Requester edits details of their task.
 <tr>
 <td>Trigger</td>
 <td>
-User clicks on one of their existing tasks.
+User clicks on the edit button in their task details screen.
 </td>
 </tr>
 <tr>
@@ -366,13 +357,11 @@ The screen of all their tasks has been revised to show the changes and the datab
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>Requester clicks on a existing task.</li>
-<li>System brings them to a page where requester can change the name of their task, description, and select the task status to be: requested.</li>
+<td><ol><li>Requester clicks on the edit button.</li>
+<li>System brings them to a page where requester can change the name of their task, description.</li>
 <li>Requester changes name of the task.</li>
 <li>Requester changes description of task.</li>
-<li>Requester changes status to be “requested”.</li>
 <li>Requester clicks the save button.</li>
-<li>System brings.</li>
 <li>System reflects changes to the database and the view tasks screen showing these changes.</li>
 </ol>
 </td>
@@ -380,7 +369,7 @@ The screen of all their tasks has been revised to show the changes and the datab
 <tr>
 <td>Exceptions</td>
 <td>
-N/A
+<li>If task status is not "requested", system notifies user that they are unable to edit their task</li>
 </td>
 </tr>
 <tr>
@@ -394,8 +383,6 @@ As a task requester, I want to add or edit tasks while off the network, and have
 US 09.01.01 <br />
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
-US 09.03.01 <br />
-As a sys admin, I want each photograph to be under 65536 bytes in size.
 </td>
 </tr>
 </table>
@@ -432,11 +419,10 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>Requester opens a task to be viewed.</li>
+<td><ol><li>Requester opens a task to be viewed in the dashboard.</li>
 <li>Requester presses delete button.</li>
-<li>App confirms that requester wants to delete selected task.</li>
-<li>Upon confirmation, selected app is deleted.</li>
-<li>The requester is brought back to their home page.</li>
+<li>Upon clicking it the selected task is deleted.</li>
+<li>The requester is brought back to their dashboard.</li>
 </ol>
 </td>
 </tr>
