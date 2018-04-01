@@ -29,8 +29,9 @@
     - [UC 06.01.01: View Assigned Task List](#view-assigned-task-list)
     - [UC 06.02.01: View Assigned Task Details](#view-assigned-task-details)
   + [Task Done](#task-done)
-    - [UC 07.01.01: Set Task Status to "Done"](#set-task-status-to-done)
-    - [UC 07.02.01: Set Task Status to "Requested"](#set-task-status-to-requested)
+    - [UC 07.01.01: Set Task Status from "assigned" to "Done"](#set-task-status-to-done)
+    - [UC 07.02.01: Set Task Status from "assigned" to "Requested"](#set-task-status-to-requested)
+    - [UC 07.03.01: Set Task Status from "assigned" to "bidded"](#set-task-status-to-bidded)
   + [Offline Behaviour](#offline-behaviour)
     - [UC 08.01.01: Offline Add or Edit](#offline-add-or-edit)
   + [Photographs](#photographs)
@@ -897,23 +898,24 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 <tr>
 <td>Goal</td>
-<td>Task provider can view a list of tasks.</td>
+<td>Task provider can view a list of tasks that this provider have bidded on,each with its task requester username, title, status, lowest bid so far, and his bid.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>PTask provider clicks the view tasks button.</td>
+<td>Task provider clicks the view tasks button and then clicks the "TO SOLVE" tab.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The task provider wants to view the list of tasks.</td>
+<td>The task provider wants to view the list of tasks that he/she have bidded on.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>Task provider sees the list of the tasks.</td>
+<td>Task provider sees the list of the tasks with its task requester username, title, status, lowest bid so far, and his bid.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
 <td><ol><li>The task provider clicks on the my tasks tab.</li>
+<li>The task provider clicks on "TO SOLVE" tab.</li>
 <li>It shows the list of tasks with status, requested or bidded with detail. 
 <ol><li>Bidded on tasks:
 <ol><li>Task requester username</li>
@@ -926,7 +928,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>The provider doesn’t have any tasks.</td>
+<td>The provider haven't placed any bids on any tasks.</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -1110,14 +1112,14 @@ As a task requester, I want to view the bids on one of my tasks.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The requester accepts a bid, in turn changing the state of the task, which in turn prevents more bids on the task and clears non-accepted bids.</td>
+<td>The requester accepts a bid, in turn changing the state of the task to "assigned" and the status of this bid to "accepted" and declining all other bids and setting the status of these bids to "declined",which prevents other providers place more bids or update bids. </td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>The requester clicks on a bid they like on the task details page.</li>
-<li>The page asks for confirmation.</li>
-<li>On click “yes” the task details page is updated and the state of the task is changed as well.</li>
-<li>User can navigate their task list to find the state of the task to have changed to “assigned”.</li>
+<td><ol><li>The requester clicks on a bid they want to accept on the task details page.</li>
+<li>The requester clicks on "accept" button./li>
+<li>System navigate back to task details page.</li>
+<li>System change the state of this task to "assigned" and displays bids with one "accepted" bids and all other bids with status "declined".</li>
 </ol>
 </td>
 </tr>
@@ -1131,7 +1133,7 @@ As a task requester, I want to view the bids on one of my tasks.</td>
 <tr>
 <td>Related User Stories</td>
 <td>US 05.06.01<br />
-As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.</td>
+As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and declining any other bids on that task.</td>
 </tr>
 </table>
 
@@ -1155,7 +1157,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The requester doesn’t click on the bid.</td>
+<td>The requester clicks on a bid in task details page and clicks on declined button inside bid details dialog.</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -1168,19 +1170,24 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 <tr>
 <td>Basic Flow</td>
 <td><ol><li>The user goes to the task details page to see the bids on the task.</li>
-<li>The user doesn’t click on a bid that they don’t want to accept.</li>
-<li>The task state remains in progress.</li>
+<li>The requester clicks on a bid that he/she wants to decline.</li>
+<li>System navigates back to task details page</li>
+<li>System changes the status of this bid to "declined"</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>There is no task.</td>
+<td><ol><li>There is no task.</li>
+<li>The task has a state other than "bidded" .</li>
+<li>The bid has been declined already .</li>
+</ol>
+</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
 <td>US 05.07.01<br />
-As a task requester, I want to decline a bid on one of my tasks.</td>
+As a task requester, I want to decline a bid on one of my tasks.Declining may be done by marking the bid as such or hiding it.</td>
 </tr>
 </table>
 
@@ -1297,7 +1304,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 </table>
 
 ## Task Done <a id="task-done"></a>
-### UC 07.01.01: Set Task Status to "Done" <a id="set-task-status-to-done"></a>
+### UC 07.01.01: Set Task Status from "assigned" to "Done" <a id="set-task-status-to-done"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1305,7 +1312,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 </tr>
 <tr>
 <td>Name</td>
-<td>Set Task Status to “Done”</td>
+<td>Set Task Status from "assigned" to “Done”</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1348,7 +1355,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td>The task has a state other than "assigned</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -1357,7 +1364,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 </table>
 
-### UC 07.02.01: Set Task Status to "Requested" <a id="set-task-status-to-requested"></a>
+### UC 07.02.01: Set Task Status from "assigned" to "Requested" <a id="set-task-status-to-requested"></a>
 <table>
 <tr>
 <th>Item</th>
@@ -1365,7 +1372,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 <tr>
 <td>Name</td>
-<td>Set Task Status to "Requested"</td>
+<td>Set Task Status from "assigned" to "Requested"</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1373,15 +1380,15 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 <tr>
 <td>Goal</td>
-<td>TTask requester can set the status of a task to requested.</td>
+<td>TTask requester can set the status of a task with state "assigned" to "requested".</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>Task requester clicks on edit button of the task.</td>
+<td>Task requester clicks on "reassign" button</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The task has the previous (“assigned”) status.</td>
+<td>The task has the previous (“assigned”) status and the task only has one bid.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
@@ -1389,22 +1396,75 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>The task requester clicks on the edit button of the task.</li>
-<li>It shows the details of of the task with the previous status.</li>
-<li>The task requester taps on status.</li>
-<li>The task requester changes the status to requested.</li>
-<li>The task requester clicks on save.</li>
+<td><ol><li>The task requester clicks on a task with state "assigned".</li>
+<li>System navigates to task detailed page.</li>
+<li>The task requester clicks on "reassign" button</li>
+<li>System hides "reassign" and "FINISH TASK" button, change the state of the task to "requested" and change the status of the bid to "declined".</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td><ol><li>The task has state other than "assigned"</li>
+<li>The task has more than one bids.</li>
+</ol>
+</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 07.02.01<br />
-As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.</td>
+<td>US 07.02.01<br />As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed and there are no other bids on it.</td>
+</tr>
+</table>
+
+### UC 07.03.01: Set Task Status from "assigned" to "bidded" <a id="set-task-status-to-bidded"></a>
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>Set Task Status from "assigned" to "bidded"</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task requester</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>TTask requester can set the status of a task with state "assigned" to "bidded".</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>Task requester clicks on "reassign" button</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The task has the previous (“assigned”) status and the task has more than one bid.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The status of the task is set to “bidded”.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td><ol><li>The task requester clicks on a task with state "assigned".</li>
+<li>System navigates to task detailed page.</li>
+<li>The task requester clicks on "reassign" button</li>
+<li>System hides "reassign" and "FINISH TASK" button, change the state of the task to "bidded" and change the status of the bid to "declined".</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td><ol><li>The task has state other than "assigned"</li>
+<li>The task has only one bids.</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 07.03.01<br />As a task requester, I want to set a task with status: assigned to have status: bidded, when it is not completed and there are other bids on it.</td>
 </tr>
 </table>
 
