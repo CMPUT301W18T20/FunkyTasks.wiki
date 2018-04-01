@@ -1851,6 +1851,9 @@ As a task requester or provider, I want to view any geo location for a task, on 
 
 
 ### ADD WOW FACTOR USE CASE HERE ###
+UC 11.01.01 Give Rating
+
+UC 11.02.01 View Rating
 ## WOW factor proposal</a> 
 
 Ratings system for each user that depicts their overall 
