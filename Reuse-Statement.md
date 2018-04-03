@@ -79,3 +79,9 @@ https://stackoverflow.com/questions/2407565/bitmap-byte-size-after-decoding
 
 Camera Intent <br/>
 https://developer.android.com/training/camera/photobasics.html
+
+Check connectivity<br />
+https://stackoverflow.com/questions/10350449/how-to-check-the-internet-connection-periodically-in-whole-application
+
+Check connectivity2<br /> 
+https://stackoverflow.com/questions/30343011/how-to-check-if-an-android-device-is-online
