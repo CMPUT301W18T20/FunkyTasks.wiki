@@ -42,7 +42,9 @@
     - [UC 10.01.01: Specify Geolocation](#specify-geolocation)
     - [UC 10.02.01: View Task Geolocation](#view-task-geolocation)
     - [UC 10.03.01: See Map of All Tasks](#see-map-of-all-tasks)
-    
+  + [Ratings (#ratings)
+    - [UC 11.01.01: Post Rating](#post-rating)
+    - [UC 11.02.01: View Rating](#view-rating)
 
 ## Task Basics <a id="task-basics"></a>
 ### UC 01.01.01: Add Tasks <a id="add-tasks"></a>
@@ -1850,10 +1852,12 @@ As a task requester or provider, I want to view any geo location for a task, on 
 </table>
 
 
-### ADD WOW FACTOR USE CASE HERE ###
-UC 11.01.01 Give Rating
+### UC 11.01.01 Post Rating <a id="post-rating"></a>
+UC 11.01.01 Post Rating
 
+### UC 11.02.01 View Rating <a id="view-rating"></a>
 UC 11.02.01 View Rating
+
 ## WOW factor proposal</a> 
 
 Ratings system for each user that depicts their overall 
