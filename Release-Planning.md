@@ -111,6 +111,7 @@ DONE
 3. Update any info from previous project parts
 4. Document code
 5. Live Demo _(April 10, 2018)_
+6. Wow Factor Use case 11
 
 # External Schedule
 
