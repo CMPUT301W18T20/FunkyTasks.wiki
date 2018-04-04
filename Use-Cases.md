@@ -42,7 +42,7 @@
     - [UC 10.01.01: Specify Geolocation](#specify-geolocation)
     - [UC 10.02.01: View Task Geolocation](#view-task-geolocation)
     - [UC 10.03.01: See Map of All Tasks](#see-map-of-all-tasks)
-  + [Ratings (#ratings)
+  + [Wow Factor: Ratings] (#ratings)
     - [UC 11.01.01: Post Rating](#post-rating)
     - [UC 11.02.01: View Rating](#view-rating)
 
