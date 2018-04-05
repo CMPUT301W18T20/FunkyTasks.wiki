@@ -80,6 +80,9 @@ https://stackoverflow.com/questions/2407565/bitmap-byte-size-after-decoding
 Camera Intent <br/>
 https://developer.android.com/training/camera/photobasics.html
 
+Image Files <br/>
+https://stackoverflow.com/questions/6448856/android-camera-intent-how-to-get-full-sized-photo
+
 Check connectivity<br />
 https://stackoverflow.com/questions/10350449/how-to-check-the-internet-connection-periodically-in-whole-application
 
