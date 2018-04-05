@@ -88,3 +88,6 @@ https://stackoverflow.com/questions/10350449/how-to-check-the-internet-connectio
 
 Check connectivity2<br /> 
 https://stackoverflow.com/questions/30343011/how-to-check-if-an-android-device-is-online
+
+Maps setup<br />
+https://developers.google.com/maps/documentation/android-api/map-with-marker
