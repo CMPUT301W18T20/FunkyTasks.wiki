@@ -44,8 +44,8 @@
     - [UC 10.03.01: See Map of All Tasks](#see-map-of-all-tasks)
   + [Wow Factor: Ratings] (#ratings)
     - [UC 11.01.01: Post Rating](#post-rating)
-    - [UC 11.02.01: View Rating](#view-rating)
-
+    - [UC 11.02.01: View Other Rating](#view-rating)
+    - [UC 11.03.01: View Own Rating](#view-rating-own)
 ## Task Basics <a id="task-basics"></a>
 ### UC 01.01.01: Add Tasks <a id="add-tasks"></a>
 <table>
@@ -1856,7 +1856,11 @@ As a task requester or provider, I want to view any geo location for a task, on 
 UC 11.01.01 Post Rating
 
 ### UC 11.02.01 View Rating <a id="view-rating"></a>
-UC 11.02.01 View Rating
+UC 11.02.01 View Other Rating
+
+### UC 11.03.01 View Rating <a id="#view-rating-own"></a>
+UC 11.02.01 View Own Rating
+
 
 ## WOW factor proposal</a> 
 
