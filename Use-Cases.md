@@ -1855,10 +1855,10 @@ As a task requester or provider, I want to view any geo location for a task, on 
 ### UC 11.01.01 Post Rating <a id="post-rating"></a>
 UC 11.01.01 Post Rating
 
-### UC 11.02.01 View Rating <a id="view-rating"></a>
+### UC 11.02.01 View Other Rating <a id="view-rating"></a>
 UC 11.02.01 View Other Rating
 
-### UC 11.03.01 View Rating <a id="#view-rating-own"></a>
+### UC 11.03.01 View Own Rating <a id="#view-rating-own"></a>
 UC 11.02.01 View Own Rating
 
 
