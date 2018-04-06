@@ -1853,7 +1853,58 @@ As a task requester or provider, I want to view any geo location for a task, on 
 
 
 ### UC 11.01.01 Post Rating <a id="post-rating"></a>
-UC 11.01.01 Post Rating
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>See Map of All Tasks</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task Provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>The task provider can see a map of all tasks that have locations, with status: requested or bid, that are within 5 km of my current location.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The task provider clicks on the MAP button.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The map of all tasks that are within 5 km of current location is not shown on the screen.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The map of all tasks that are within 5 km of current location is shown on the screen.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>The task provider clicks on the MAP button.</li>
+<li>The map of all tasks that have locations, with status: requested or bid, that are within 5 km of current location is shown on the screen.</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 10.03.01 <br />
+As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bid, that are within 5 km of my current location.
+
+US 10.02.01 <br />
+As a task requester or provider, I want to view any geo location for a task, on a map.
+</td>
+</tr>
+</table>
 
 ### UC 11.02.01 View Other Rating <a id="view-rating"></a>
 UC 11.02.01 View Other Rating
@@ -1865,7 +1916,7 @@ UC 11.02.01 View Own Rating
 ## WOW factor proposal</a> 
 
 Ratings system for each user that depicts their overall 
-funkiness on a scale from 0 to 7 bananas. 
+funkiness on a scale from 0 to 5 bananas. 
 Each task requester would give a provider their rating when
 they are done the requested task based on the requester's 
 judgement for how well the provider did their job.
