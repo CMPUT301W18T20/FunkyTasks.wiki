@@ -1860,7 +1860,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 </tr>
 <tr>
 <td>Name</td>
-<td>See Map of All Tasks</td>
+<td>Give the solver a rating</td>
 </tr>
 <tr>
 <td>Actors</td>
@@ -1868,26 +1868,26 @@ As a task requester or provider, I want to view any geo location for a task, on 
 </tr>
 <tr>
 <td>Goal</td>
-<td>The task provider can see a map of all tasks that have locations, with status: requested or bid, that are within 5 km of my current location.</td>
+<td>The task provider can see a rating bar with which they can give the solver a rating b/w 0 and 5.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The task provider clicks on the MAP button.</td>
+<td>The task provider clicks on "finish task"</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The map of all tasks that are within 5 km of current location is not shown on the screen.</td>
+<td>The task provider has accepted a bid</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The map of all tasks that are within 5 km of current location is shown on the screen.</td>
+<td>The rating bar sends the rating to the solver user data for calculation.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>The task provider clicks on the MAP button.</li>
-<li>The map of all tasks that have locations, with status: requested or bid, that are within 5 km of current location is shown on the screen.</li>
+<li>The task provider clicks on the "finish task" button.</li>
+<li>The task provider sets a rating on the screen and clicks the "rate!" button.</li>
 </ol
 </td>
 </tr>
