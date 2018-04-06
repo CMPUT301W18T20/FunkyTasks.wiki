@@ -91,3 +91,6 @@ https://stackoverflow.com/questions/30343011/how-to-check-if-an-android-device-i
 
 Maps setup<br />
 https://developers.google.com/maps/documentation/android-api/map-with-marker
+
+Maps troubleshooting<br />
+https://stackoverflow.com/questions/16564550/in-version-2-map-view-does-not-show-map
