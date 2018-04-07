@@ -97,3 +97,6 @@ https://stackoverflow.com/questions/16564550/in-version-2-map-view-does-not-show
 
 Rotate bitmaps <br />
 https://stackoverflow.com/a/16219591
+
+Emulator check <br />
+https://stackoverflow.com/a/21505193
