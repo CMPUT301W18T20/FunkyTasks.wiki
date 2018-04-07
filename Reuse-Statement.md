@@ -94,3 +94,6 @@ https://developers.google.com/maps/documentation/android-api/map-with-marker
 
 Maps troubleshooting<br />
 https://stackoverflow.com/questions/16564550/in-version-2-map-view-does-not-show-map
+
+Rotate bitmaps <br />
+https://stackoverflow.com/a/16219591
