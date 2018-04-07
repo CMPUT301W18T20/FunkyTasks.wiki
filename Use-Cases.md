@@ -1897,20 +1897,122 @@ As a task requester or provider, I want to view any geo location for a task, on 
 </tr>
 <tr>
 <td>Related User Stories</td>
-<td>US 10.03.01 <br />
-As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bid, that are within 5 km of my current location.
+<td>US 11.02.01 <br />
+As a task provider, I want to be able to view a bidder's rating.
 
-US 10.02.01 <br />
-As a task requester or provider, I want to view any geo location for a task, on a map.
+US 11.03.01 <br />
+As a task requester or provider, I want to be able to view my own rating.
 </td>
 </tr>
 </table>
 
 ### UC 11.02.01 View Other Rating <a id="view-rating"></a>
-UC 11.02.01 View Other Rating
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>See the ratings of a bidder</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task Provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>The task provider can see a rating for the bidder in question.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The task provider clicks on a bid.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The task provider has accessed the task page from the dashboard.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The provider can see the rating of the bidder.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>The task provider clicks on bid on the task.</li>
+<li>The task provider can see the bidder's rating.</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 11.01.01 <br />
+As a task provider, I want to be able to give a bidder a rating.
+
+US 11.03.01 <br />
+As a task requester or provider, I want to be able to view my own rating.
+</td>
+</tr>
+</table>
 
 ### UC 11.03.01 View Own Rating <a id="#view-rating-own"></a>
-UC 11.02.01 View Own Rating
+<table>
+<tr>
+<th>Item</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Name</td>
+<td>See the ratings of same user.</td>
+</tr>
+<tr>
+<td>Actors</td>
+<td>Task Provider</td>
+</tr>
+<tr>
+<td>Goal</td>
+<td>The user can see their own rating.</td>
+</tr>
+<tr>
+<td>Trigger</td>
+<td>The task provider clicks on "edit profile" page.</td>
+</tr>
+<tr>
+<td>Precondition</td>
+<td>The user needs to see their own rating.</td>
+</tr>
+<tr>
+<td>Postcondition</td>
+<td>The user can see their own rating.</td>
+</tr>
+<tr>
+<td>Basic Flow</td>
+<td> 
+<ol> 
+<li>The task provider/bidder goes to "edit profile" page.</li>
+<li>The task provider/bidder can see their own rating.</li>
+</ol
+</td>
+</tr>
+<tr>
+<td>Exceptions</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>Related User Stories</td>
+<td>US 11.02.01 <br />
+As a task provider, I want to be able to see a bidder's rating.
+
+US 11.01.01 <br />
+As a task requester, I need to be able to rate a bidder after the task is completed.
+</td>
+</tr>
+</table>
 
 
 ## WOW factor proposal</a> 
