@@ -1578,14 +1578,17 @@ As a task requester, I want to edit the details for any one of my tasks
 <tr>
 <td>Exceptions</td>
 <td>If the task requester has not allowed the application to have access to the camera and clicks on the camera icon:<ol><li>An error message will pop up: “FunkyTasks does not have access to the camera. To enable access, go on settings.”</li>
-<li>He/she will not be able to upload photos until access is enabled.</li></ol></td>
-<li>If there are more than 10 photos to a task, system will prompt user that they are not allowed to do that. </li>
+<li>He/she will not be able to upload photos until access is enabled.</li></ol>
+<li>If there are more than 10 photos to a task, system will prompt user that they are not allowed to do that.</li>
+
+</td>
+
 </tr>
 <tr>
 <td>Related User Stories</td>
 <td>US 09.01.01<br />
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
-<td>US 09.01.02 <br />
+US 09.01.02 <br />
 As a task requester, I want the maximum number of photographs that can be attached to a task to be at least 10.
 
 </td>
