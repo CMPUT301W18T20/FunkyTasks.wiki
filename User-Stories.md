@@ -1,4 +1,4 @@
-Task Basics
+## Task Basics <a id="task-basics"></a>
 
 US 01.01.01
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
@@ -18,7 +18,7 @@ As a task requester, I want to edit the details for any one of my tasks with sta
 US 01.04.01
 As a task requester, I want to delete a task of mine.
 
-Task Details
+## Task Details <a id="task-details"></a>
 
 US 02.01.01
 As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
@@ -28,7 +28,7 @@ As a task requester or provider, I want a task to have a status to be one of: re
 
 Bidded means at least one provider bidded on the task.
 
-User Profile
+## User Profile <a id="user-profile"></a>
 
 US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
@@ -45,7 +45,7 @@ As a user, I want to edit the contact information in my profile.
 US 03.03.01
 As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
-Searching
+## Searching <a id="searching"></a>
 
 US 04.01.01
 As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
@@ -53,7 +53,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 US 04.02.01
 As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
 
-Task Bidding
+## Task Bidding <a id="task-bidding"></a>
 
 US 05.01.01
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
@@ -78,7 +78,7 @@ As a task requester, I want to decline a bid on one of my tasks.
 
 Declining may be done by marking the bid as such or hiding it.
 
-Task Assigned
+## Task Assigned <a id="task-assigned"></a>
 
 US 06.01.01
 As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
@@ -86,7 +86,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 US 06.02.01
 As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
 
-Task Done
+## Task Done <a id="task-done"></a>
 
 US 07.01.01
 As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
@@ -97,12 +97,12 @@ As a task requester, I want to set a task with status: assigned to have status: 
 US 07.03.01 (added 2018-03-28)
 As a task requester, I want to set a task with status: assigned to have status: bidded, when it is not completed and there are other bids on it.
 
-Offline behavior
+## Offline Behaviour <a id="offline-behaviour"></a>
 
 US 08.01.01
 As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
 
-Photographs
+## Photographs <a id="photographs"></a>
 
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
@@ -116,7 +116,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 US 09.03.01
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 
-Geolocation and Maps
+## Geolocation and Maps <a id="geolocation-and-maps"></a>
 
 US 10.01.01
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
@@ -127,6 +127,6 @@ As a task requester or provider, I want to view any geo location for a task, on 
 US 10.03.01
 As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
 
-"Wow" Factor
+## WOW factor proposal</a> 
 US 11.01.01
 As a task requester, I want to be able to rate a task provider based on how well he/she did on the task. 
