@@ -1,3 +1,3 @@
 **Welcome to the FunkyTasks wiki!**
 
-Paste Promo video link here after
+https://www.youtube.com/watch?v=FOpIKecSgJg&feature=youtu.be
