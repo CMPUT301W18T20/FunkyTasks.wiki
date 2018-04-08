@@ -1857,7 +1857,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 </tr>
 </table>
 
-<a id="ratings"></a>
+## Wow Factor: Ratings <a id="ratings"></a>
 ### UC 11.01.01 Post Rating <a id="post-rating"></a>
 <table>
 <tr>
