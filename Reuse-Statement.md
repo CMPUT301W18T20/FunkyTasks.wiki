@@ -100,3 +100,6 @@ https://stackoverflow.com/a/16219591
 
 Emulator check <br />
 https://stackoverflow.com/a/21505193
+
+Sending Location data between activities <br />
+https://stackoverflow.com/a/30274577
