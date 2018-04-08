@@ -1720,29 +1720,29 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>In the task details, task requester can edit location details.</td>
+<td>In the create task screen, task requester can click the addd location button.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The task details has no information about geodetails.</td>
+<td>The task has no information about geodetails.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The task details has been edited by requester to have geodetails.</td>
+<td>The task has a location.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
-<td><ol><li>Requester navigates to task details page.</li>
-<li>Requester clicks on some kind of edit button.</li>
-<li>Requester selects geodetails using maps API integration.</li>
-<li>Requester sets the details for task takers to see.</li>
+<td><ol><li>Requester navigates to the create task button on the main screen.</li>
+<li>Requester clicks on add location button.</li>
+<li>Requester selects geodetails using maps API integration by clicking on the screen where they want the location marker to be.</li>
+<li>Requester inputs rest of the task details and clicks save.</li>
 </ol>
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td><ol><li>Requester wants to be contacted about details.</li>
-<li>Requester does not want to reveal geodetails.</li></ol></td>
+<td><ol><li>User does not allow google maps permissions</li>
+<li>System does not allow user to add location then.</li></ol></td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -1771,7 +1771,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The task requester or provider clicks on the LOCATION button.</td>
+<td>The task requester or provider clicks on the view location button.</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -1785,14 +1785,14 @@ As a task requester, I want to specify a geo location on a map as further viewab
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>The task requester or provider clicks on the LOCATION button.</li>
+<li>The task requester or provider clicks on the view location button in their respective task details screen.</li>
 <li>The geolocation of the task is shown on the screen.</li>
 </ol
 </td>
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>N/A</td>
+<td>If there is no location: System notifies user that there is no location for the task</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -1823,7 +1823,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The task provider clicks on the MAP button.</td>
+<td>The task provider clicks on the map button in the search task screen.</td>
 </tr>
 <tr>
 <td>Precondition</td>
@@ -1837,7 +1837,7 @@ As a task requester or provider, I want to view any geo location for a task, on 
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>The task provider clicks on the MAP button.</li>
+<li>The task provider clicks on the map button in the search task screen.</li>
 <li>The map of all tasks that have locations, with status: requested or bid, that are within 5 km of current location is shown on the screen.</li>
 </ol
 </td>
