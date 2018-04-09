@@ -106,3 +106,9 @@ https://stackoverflow.com/a/30274577
 
 Accessing Location for Maps <br />
 https://stackoverflow.com/questions/42367681/using-fragment-i-want-get-current-location-in-android
+https://www.ssaurel.com/blog/how-to-get-user-current-location-with-gps-or-network/
+https://stackoverflow.com/questions/20210565/android-location-manager-get-gps-location-if-no-gps-then-get-to-network-provid
+https://developer.android.com/reference/android/location/LocationManager.html
+https://stackoverflow.com/questions/40955070/access-fine-location-not-working
+https://stackoverflow.com/questions/48157351/illegalargumentexception-invalid-provider-null-only-on-first-launch
+https://stackoverflow.com/questions/40760625/how-to-check-permission-in-fragment
