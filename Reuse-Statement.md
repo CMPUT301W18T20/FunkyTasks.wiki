@@ -112,3 +112,6 @@ https://developer.android.com/reference/android/location/LocationManager.html <b
 https://stackoverflow.com/questions/40955070/access-fine-location-not-working <br />
 https://stackoverflow.com/questions/48157351/illegalargumentexception-invalid-provider-null-only-on-first-launch <br />
 https://stackoverflow.com/questions/40760625/how-to-check-permission-in-fragment
+
+To calculate the distance between two map points<br />
+https://stackoverflow.com/questions/3694380/calculating-distance-between-two-points-using-latitude-longitude-what-am-i-doi
