@@ -115,3 +115,6 @@ https://stackoverflow.com/questions/40760625/how-to-check-permission-in-fragment
 
 To calculate the distance between two map points<br />
 https://stackoverflow.com/questions/3694380/calculating-distance-between-two-points-using-latitude-longitude-what-am-i-doi
+
+For animating the map to current location<br />
+https://stackoverflow.com/questions/29400463/googlemap-cameraupdate-moves-to-wrong-coordinates
