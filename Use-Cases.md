@@ -1920,30 +1920,30 @@ As a task requester or provider, I want to be able to view my own rating.
 </tr>
 <tr>
 <td>Actors</td>
-<td>Task Provider</td>
+<td>Task Requester</td>
 </tr>
 <tr>
 <td>Goal</td>
-<td>The task provider can see a rating for the bidder in question.</td>
+<td>The task requester can see a rating for the bidder in question.</td>
 </tr>
 <tr>
 <td>Trigger</td>
-<td>The task provider clicks on a bid.</td>
+<td>The task reqester clicks on a bid.</td>
 </tr>
 <tr>
 <td>Precondition</td>
-<td>The task provider has accessed the task page from the dashboard.</td>
+<td>The task requester has accessed the task page from the dashboard.</td>
 </tr>
 <tr>
 <td>Postcondition</td>
-<td>The provider can see the rating of the bidder.</td>
+<td>The requester can see the rating of the bidder.</td>
 </tr>
 <tr>
 <td>Basic Flow</td>
 <td> 
 <ol> 
-<li>The task provider clicks on bid on the task.</li>
-<li>The task provider can see the bidder's rating.</li>
+<li>The task requester clicks on bid on the task.</li>
+<li>The task requester can see the bidder's rating.</li>
 </ol
 </td>
 </tr>
@@ -2008,7 +2008,7 @@ As a task requester or provider, I want to be able to view my own rating.
 <tr>
 <td>Related User Stories</td>
 <td>US 11.02.01 <br />
-As a task provider, I want to be able to see a bidder's rating.
+As a task requester, I want to be able to view a providers's rating.
 
 US 11.01.01 <br />
 As a task requester, I need to be able to rate a bidder after the task is completed.
