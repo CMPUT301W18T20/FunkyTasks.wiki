@@ -1506,7 +1506,6 @@ As a task requester, I want to set a task with status: assigned to have status: 
 <li>Add button for a new task.</li></ol></li>
 <li>The task requester edits/adds the title of the task.</li>
 <li>The task requester edits/adds a brief description of the task.</li>
-<li>The task requester sets the status of the task.</li>
 <li>The device connects to the network.</li>
 <li>All the changes is synchronized.</li>
 </ol>
@@ -1514,7 +1513,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>The task is not able to synchronize after connected to the network .</td>
+<td>The task synchronizes with the online database only after connected to the network.</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
