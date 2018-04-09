@@ -103,3 +103,6 @@ https://stackoverflow.com/a/21505193
 
 Sending Location data between activities <br />
 https://stackoverflow.com/a/30274577
+
+Accessing Location for Maps <br />
+https://stackoverflow.com/questions/42367681/using-fragment-i-want-get-current-location-in-android
