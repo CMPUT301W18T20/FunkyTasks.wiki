@@ -766,9 +766,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>If the task provider clicks on the SEARCH button without typing a set of keywords in the SEARCH bar, an error message will pop up on the screen prompting the participant to enter a keyword / keywords.
-<li>If the participant has not searched for any task after the application is refreshed, nothing but the SEARCH bar and the SEARCH button is displayed on the screen.</li>
-</td>
+<td>N/A</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
@@ -823,8 +821,7 @@ As a task provider, I want to specify a set of keywords, and search for all task
 </tr>
 <tr>
 <td>Exceptions</td>
-<td>If the task provider clicks on the SEARCH button without typing a set of keywords in the SEARCH bar, an error message will pop up on the screen prompting the participant to enter a keyword / keywords.</td>
-<li>If the participant has not searched for any task after the application is refreshed, nothing but the SEARCH bar and the SEARCH button is displayed on the screen.</li>
+<td>N/A</td>
 </tr>
 <tr>
 <td>Related User Stories</td>
