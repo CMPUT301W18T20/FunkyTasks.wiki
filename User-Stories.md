@@ -132,7 +132,7 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 As a task requester, I want to be able to rate a task provider based on how well he/she did on the task. 
 
 * US 11.02.01
-As a task requester or provider, I want to be able to view another username's rating. 
+As a task requester I want to be able to view another providers's rating. 
 
 * US 11.03.01
 As a user, I want to view my own rating. 
