@@ -1,6 +1,5 @@
-## Storyboard
-![](https://github.com/CMPUT301W18T20/FunkyTasks/blob/master/doc/UI_FunkyTasks.png)
-# User Interface
+# Storyboard
+![](https://github.com/CMPUT301W18T20/FunkyTasks/blob/master/doc/user-interface/FunkyTasks-Storyboard.png)# User Interface
 ### Signup
 ![](https://github.com/CMPUT301W18T20/FunkyTasks/blob/master/doc/user-interface/signup.png)
 ### Login
